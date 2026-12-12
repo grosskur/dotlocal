@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "pscale",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 11946223,
+      "hash": "blake3",
+      "digest": "ee23bfe4c343291397ebea1530b8002876d7321ad429a8a64efff0f208b806e1",
+      "format": "tar.gz",
+      "path": "pscale",
+      "providers": [
+        {
+          "url": "https://github.com/planetscale/cli/releases/download/v0.363.0/pscale_0.363.0_macOS_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/planetscale/cli",
+          "tag": "v0.363.0",
+          "name": "pscale_0.363.0_macOS_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 11694404,
+      "hash": "blake3",
+      "digest": "e5c85eafad3ee9ad8dd8cd701870748808d81c0ba55f445651756a9f5ffb5c7b",
+      "format": "tar.gz",
+      "path": "pscale",
+      "providers": [
+        {
+          "url": "https://github.com/planetscale/cli/releases/download/v0.363.0/pscale_0.363.0_linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/planetscale/cli",
+          "tag": "v0.363.0",
+          "name": "pscale_0.363.0_linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 13129197,
+      "hash": "blake3",
+      "digest": "c389911e04462ae1bf64311362770374c34a80133050d43af4cc7318460c05de",
+      "format": "tar.gz",
+      "path": "pscale",
+      "providers": [
+        {
+          "url": "https://github.com/planetscale/cli/releases/download/v0.363.0/pscale_0.363.0_linux_amd64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/planetscale/cli",
+          "tag": "v0.363.0",
+          "name": "pscale_0.363.0_linux_amd64.tar.gz"
+        }
+      ]
+    }
+  }
+}
