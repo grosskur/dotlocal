@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "kubens",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 7884437,
+      "hash": "blake3",
+      "digest": "3b60bc6c335dc63fea58727b6b4bee0eb2ffeea36b4b1639bb1b29e3cbe84eac",
+      "format": "tar.gz",
+      "path": "kubens",
+      "providers": [
+        {
+          "url": "https://github.com/ahmetb/kubectx/releases/download/v0.11.0/kubens_v0.11.0_darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/ahmetb/kubectx",
+          "tag": "v0.11.0",
+          "name": "kubens_v0.11.0_darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 7561883,
+      "hash": "blake3",
+      "digest": "f3052373f44c6d7b151f54605b608ba8ac32da91e439fb061c53d74d2e9dd759",
+      "format": "tar.gz",
+      "path": "kubens",
+      "providers": [
+        {
+          "url": "https://github.com/ahmetb/kubectx/releases/download/v0.11.0/kubens_v0.11.0_linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/ahmetb/kubectx",
+          "tag": "v0.11.0",
+          "name": "kubens_v0.11.0_linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 8629090,
+      "hash": "blake3",
+      "digest": "68034739b5a71c60b7309e6d01f2cd94071b6d782b2fd80fbfdb4daf10776ed8",
+      "format": "tar.gz",
+      "path": "kubens",
+      "providers": [
+        {
+          "url": "https://github.com/ahmetb/kubectx/releases/download/v0.11.0/kubens_v0.11.0_linux_x86_64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/ahmetb/kubectx",
+          "tag": "v0.11.0",
+          "name": "kubens_v0.11.0_linux_x86_64.tar.gz"
+        }
+      ]
+    }
+  }
+}

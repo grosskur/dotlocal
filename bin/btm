@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "btm",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 1750181,
+      "hash": "blake3",
+      "digest": "0a444de1d79fce916a59a1a58a1d7146d8a75de1d2344f8c2c87b3408bcb20fa",
+      "format": "tar.gz",
+      "path": "btm",
+      "providers": [
+        {
+          "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/ClementTsang/bottom",
+          "tag": "0.15.0",
+          "name": "bottom_aarch64-apple-darwin.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 1921724,
+      "hash": "blake3",
+      "digest": "35988a60ac4c6648f16c9548a2b3f671f6fad2f6f4feb505b195ded29e198727",
+      "format": "tar.gz",
+      "path": "btm",
+      "providers": [
+        {
+          "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/ClementTsang/bottom",
+          "tag": "0.15.0",
+          "name": "bottom_aarch64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 2138443,
+      "hash": "blake3",
+      "digest": "e0e1dd4a7eff346cad267bb806bae3510ff407ee33b572b75ffa0d948723bf15",
+      "format": "tar.gz",
+      "path": "btm",
+      "providers": [
+        {
+          "url": "https://github.com/ClementTsang/bottom/releases/download/0.15.0/bottom_x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/ClementTsang/bottom",
+          "tag": "0.15.0",
+          "name": "bottom_x86_64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "actionlint",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 2164202,
+      "hash": "blake3",
+      "digest": "66664aee83de1e0da86ff267e8b8a3650efeb4129794c597fcfc4f75324f56a0",
+      "format": "tar.gz",
+      "path": "actionlint",
+      "providers": [
+        {
+          "url": "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/rhysd/actionlint",
+          "tag": "v1.7.12",
+          "name": "actionlint_1.7.12_darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 2111482,
+      "hash": "blake3",
+      "digest": "03c7c76045eba860e5c3ff6fcf4173248e909d6f017beb87a0518c8526ef3ddd",
+      "format": "tar.gz",
+      "path": "actionlint",
+      "providers": [
+        {
+          "url": "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/rhysd/actionlint",
+          "tag": "v1.7.12",
+          "name": "actionlint_1.7.12_linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 2353908,
+      "hash": "blake3",
+      "digest": "0974c73be2b3d107e24b60e31dfdc6e59402ee92e39e8fdb06e04c3a39e43914",
+      "format": "tar.gz",
+      "path": "actionlint",
+      "providers": [
+        {
+          "url": "https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/rhysd/actionlint",
+          "tag": "v1.7.12",
+          "name": "actionlint_1.7.12_linux_amd64.tar.gz"
+        }
+      ]
+    }
+  }
+}

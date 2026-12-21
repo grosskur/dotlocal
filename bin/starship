@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "starship",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 4456110,
+      "hash": "blake3",
+      "digest": "29f4cb4402df6629a445b3b4dfef3ae577abf588771d84028bcc19e937b8a780",
+      "format": "tar.gz",
+      "path": "starship",
+      "providers": [
+        {
+          "url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/starship/starship",
+          "tag": "v1.28.1",
+          "name": "starship-aarch64-apple-darwin.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 5016708,
+      "hash": "blake3",
+      "digest": "38bbde609212eb44788615512f50d1ac0b3d4f80e47f8ee917827d67eb126d95",
+      "format": "tar.gz",
+      "path": "starship",
+      "providers": [
+        {
+          "url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/starship/starship",
+          "tag": "v1.28.1",
+          "name": "starship-aarch64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 5508383,
+      "hash": "blake3",
+      "digest": "8750d012ad99d96995ac4b2e8093674ca27a82223809a0c9d1d71a1805e8f58d",
+      "format": "tar.gz",
+      "path": "starship",
+      "providers": [
+        {
+          "url": "https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/starship/starship",
+          "tag": "v1.28.1",
+          "name": "starship-x86_64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}

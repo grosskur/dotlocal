@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "atuin",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 25722713,
+      "hash": "blake3",
+      "digest": "3e02fa23e3a504d8527d574832013ecb1385323a1759221238b161dda024de8c",
+      "format": "tar.gz",
+      "path": "atuin-aarch64-apple-darwin/atuin",
+      "providers": [
+        {
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/atuinsh/atuin",
+          "tag": "v18.29.0",
+          "name": "atuin-aarch64-apple-darwin.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 29685104,
+      "hash": "blake3",
+      "digest": "40c917974af15666e70dfa47c458cb7086d6984579da7a6e7aa8c40658b47309",
+      "format": "tar.gz",
+      "path": "atuin-aarch64-unknown-linux-musl/atuin",
+      "providers": [
+        {
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/atuinsh/atuin",
+          "tag": "v18.29.0",
+          "name": "atuin-aarch64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 31634504,
+      "hash": "blake3",
+      "digest": "6706f16416b3bfcd86db52dbdb0ade73c6636b3653f52fe8f9fb3c4661ce02a7",
+      "format": "tar.gz",
+      "path": "atuin-x86_64-unknown-linux-musl/atuin",
+      "providers": [
+        {
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/atuinsh/atuin",
+          "tag": "v18.29.0",
+          "name": "atuin-x86_64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "duf",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 1212705,
+      "hash": "blake3",
+      "digest": "6077fe4cc9d4c56b2caf0369c12d8e104ff6174845e6a71d3320643093b9ecff",
+      "format": "tar.gz",
+      "path": "duf",
+      "providers": [
+        {
+          "url": "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/muesli/duf",
+          "tag": "v0.9.1",
+          "name": "duf_0.9.1_darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 1189297,
+      "hash": "blake3",
+      "digest": "b132c6889e2c0be133a081f2050167b60a040e473c7970f57c09b2a2025630b6",
+      "format": "tar.gz",
+      "path": "duf",
+      "providers": [
+        {
+          "url": "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/muesli/duf",
+          "tag": "v0.9.1",
+          "name": "duf_0.9.1_linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 1285584,
+      "hash": "blake3",
+      "digest": "37b3a98876a8de1da64210227f3247a1cc7a653149b7df6a36828d3d5f5502fa",
+      "format": "tar.gz",
+      "path": "duf",
+      "providers": [
+        {
+          "url": "https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_linux_x86_64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/muesli/duf",
+          "tag": "v0.9.1",
+          "name": "duf_0.9.1_linux_x86_64.tar.gz"
+        }
+      ]
+    }
+  }
+}

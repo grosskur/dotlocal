@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "chezmoi",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 15723579,
+      "hash": "blake3",
+      "digest": "b8a1b4476140043e6c057fd93a51b60649ac4a9a9747213c20ff2995a1e5af8b",
+      "format": "tar.gz",
+      "path": "chezmoi",
+      "providers": [
+        {
+          "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/twpayne/chezmoi",
+          "tag": "v2.75.0",
+          "name": "chezmoi_2.75.0_darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 15117555,
+      "hash": "blake3",
+      "digest": "190ebaab3d82a9a01c23c248504d55f5da9beb814008091280ed95d9bca9a47c",
+      "format": "tar.gz",
+      "path": "chezmoi",
+      "providers": [
+        {
+          "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/twpayne/chezmoi",
+          "tag": "v2.75.0",
+          "name": "chezmoi_2.75.0_linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 16874220,
+      "hash": "blake3",
+      "digest": "7f99c2451aeede8e78802e892e594aca1460ed558e6cd36e2c0dbdb5242931f5",
+      "format": "tar.gz",
+      "path": "chezmoi",
+      "providers": [
+        {
+          "url": "https://github.com/twpayne/chezmoi/releases/download/v2.75.0/chezmoi_2.75.0_linux-musl_amd64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/twpayne/chezmoi",
+          "tag": "v2.75.0",
+          "name": "chezmoi_2.75.0_linux-musl_amd64.tar.gz"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "hyperfine",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 609501,
+      "hash": "blake3",
+      "digest": "1aa49de86ca7f0f43d6b09373660d40b94350254c025089ebd7cd517dd55c216",
+      "format": "tar.gz",
+      "path": "hyperfine-v2.0.0-aarch64-apple-darwin/hyperfine",
+      "providers": [
+        {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/sharkdp/hyperfine",
+          "tag": "v2.0.0",
+          "name": "hyperfine-v2.0.0-aarch64-apple-darwin.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 679032,
+      "hash": "blake3",
+      "digest": "987ca1bfa4326144e7073a31c8cb7477176d77656b5bda488fd50a0feb1230ed",
+      "format": "tar.gz",
+      "path": "hyperfine-v2.0.0-aarch64-unknown-linux-musl/hyperfine",
+      "providers": [
+        {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/sharkdp/hyperfine",
+          "tag": "v2.0.0",
+          "name": "hyperfine-v2.0.0-aarch64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 737116,
+      "hash": "blake3",
+      "digest": "af714844ed5a4400b59e3463a856dc9bcdcdce0f8d40976bb2a721818b1a421b",
+      "format": "tar.gz",
+      "path": "hyperfine-v2.0.0-x86_64-unknown-linux-musl/hyperfine",
+      "providers": [
+        {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/sharkdp/hyperfine",
+          "tag": "v2.0.0",
+          "name": "hyperfine-v2.0.0-x86_64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}

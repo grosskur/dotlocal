@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "mise",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 57770730,
+      "hash": "blake3",
+      "digest": "39093204238dbbd3fe24dd939e2a5b35fca8aa601da0c35afaecc0139bdd1a10",
+      "format": "tar.gz",
+      "path": "mise/bin/mise",
+      "providers": [
+        {
+          "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-macos-arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jdx/mise",
+          "tag": "v2026.12.14",
+          "name": "mise-v2026.12.14-macos-arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 72429786,
+      "hash": "blake3",
+      "digest": "3012185ba1364a8d0eae539af32e9746d500dbdb86f10ad857c2c4f8052651d3",
+      "format": "tar.gz",
+      "path": "mise/bin/mise",
+      "providers": [
+        {
+          "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-arm64-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jdx/mise",
+          "tag": "v2026.12.14",
+          "name": "mise-v2026.12.14-linux-arm64-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 64300473,
+      "hash": "blake3",
+      "digest": "95ee91a1a6d259911e3bee13bb09c5661f6a2f3f950acc3ad55aed3d796a5904",
+      "format": "tar.gz",
+      "path": "mise/bin/mise",
+      "providers": [
+        {
+          "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-x64-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jdx/mise",
+          "tag": "v2026.12.14",
+          "name": "mise-v2026.12.14-linux-x64-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}

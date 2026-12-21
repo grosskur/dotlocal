@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "lazygit",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 7460940,
+      "hash": "blake3",
+      "digest": "e09aad295dc1a879c1310e2c87fb88f298146fabb38442264fe346b623065dda",
+      "format": "tar.gz",
+      "path": "lazygit",
+      "providers": [
+        {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jesseduffield/lazygit",
+          "tag": "v0.68.0",
+          "name": "lazygit_0.68.0_darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 7155634,
+      "hash": "blake3",
+      "digest": "ace3cbff729e31d5c526e8726ac9ef8d66dc165f17ed9acf4d9545734f5b2391",
+      "format": "tar.gz",
+      "path": "lazygit",
+      "providers": [
+        {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jesseduffield/lazygit",
+          "tag": "v0.68.0",
+          "name": "lazygit_0.68.0_linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 7922088,
+      "hash": "blake3",
+      "digest": "3c1a51d72244ad62e768e99e1c59a6223e7e6db4671d1a54e17d88ab4b686ec3",
+      "format": "tar.gz",
+      "path": "lazygit",
+      "providers": [
+        {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jesseduffield/lazygit",
+          "tag": "v0.68.0",
+          "name": "lazygit_0.68.0_linux_x86_64.tar.gz"
+        }
+      ]
+    }
+  }
+}

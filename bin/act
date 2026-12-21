@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "act",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 7941896,
+      "hash": "blake3",
+      "digest": "ca56728965506ce10f4ea3532019c18a9fe961aeefb890b5c0b0692b9842ae30",
+      "format": "tar.gz",
+      "path": "act",
+      "providers": [
+        {
+          "url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/nektos/act",
+          "tag": "v0.2.99",
+          "name": "act_Darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 7662460,
+      "hash": "blake3",
+      "digest": "dd54093c907b0825981a82f9fab39fdbd03bf164f3cd98896704e32251a698ce",
+      "format": "tar.gz",
+      "path": "act",
+      "providers": [
+        {
+          "url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/nektos/act",
+          "tag": "v0.2.99",
+          "name": "act_Linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 8491994,
+      "hash": "blake3",
+      "digest": "3404b7ab97c600216c4830318d75b86103bbb9ba333f677211ebc0e64d32a323",
+      "format": "tar.gz",
+      "path": "act",
+      "providers": [
+        {
+          "url": "https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_x86_64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/nektos/act",
+          "tag": "v0.2.99",
+          "name": "act_Linux_x86_64.tar.gz"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "mlr",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 5772442,
+      "hash": "blake3",
+      "digest": "c1575fcfb21392a30b86348e5d268a531bb38d7876d8d856d39570599555f826",
+      "format": "tar.gz",
+      "path": "miller-6.24.0-darwin-arm64/mlr",
+      "providers": [
+        {
+          "url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-darwin-arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/johnkerl/miller",
+          "tag": "v6.24.0",
+          "name": "miller-6.24.0-darwin-arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 5537195,
+      "hash": "blake3",
+      "digest": "fabaef280dcfa29b6437b7378e363f062c399f6404235f91470e6175839edfb3",
+      "format": "tar.gz",
+      "path": "miller-6.24.0-linux-arm64/mlr",
+      "providers": [
+        {
+          "url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/johnkerl/miller",
+          "tag": "v6.24.0",
+          "name": "miller-6.24.0-linux-arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 6270782,
+      "hash": "blake3",
+      "digest": "49fb3ec64cf00695a0b6035843f28cf1c6340a8dc94d5dd7b181c4b147b768d3",
+      "format": "tar.gz",
+      "path": "miller-6.24.0-linux-amd64/mlr",
+      "providers": [
+        {
+          "url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-amd64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/johnkerl/miller",
+          "tag": "v6.24.0",
+          "name": "miller-6.24.0-linux-amd64.tar.gz"
+        }
+      ]
+    }
+  }
+}

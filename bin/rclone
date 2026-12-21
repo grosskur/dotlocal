@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "rclone",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 32753681,
+      "hash": "blake3",
+      "digest": "904ea7694a99b74f0690bb320f3d47fc0763257bfce21c8ecd90f10dc8b8c13b",
+      "format": "zip",
+      "path": "rclone-v1.76.1-osx-arm64/rclone",
+      "providers": [
+        {
+          "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-arm64.zip"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/rclone/rclone",
+          "tag": "v1.76.1",
+          "name": "rclone-v1.76.1-osx-arm64.zip"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 28776577,
+      "hash": "blake3",
+      "digest": "d7e941e96d2000bc096921ade897c07ae7571f8af4b88b1a32be44f4fa14101c",
+      "format": "zip",
+      "path": "rclone-v1.76.1-linux-arm64/rclone",
+      "providers": [
+        {
+          "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.zip"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/rclone/rclone",
+          "tag": "v1.76.1",
+          "name": "rclone-v1.76.1-linux-arm64.zip"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 31742532,
+      "hash": "blake3",
+      "digest": "d8baeb910ca249f9dd3494f1bce499811f07ed1e2600ad45d871b92ddd16b344",
+      "format": "zip",
+      "path": "rclone-v1.76.1-linux-amd64/rclone",
+      "providers": [
+        {
+          "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.zip"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/rclone/rclone",
+          "tag": "v1.76.1",
+          "name": "rclone-v1.76.1-linux-amd64.zip"
+        }
+      ]
+    }
+  }
+}

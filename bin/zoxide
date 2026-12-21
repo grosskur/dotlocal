@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "zoxide",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 499142,
+      "hash": "blake3",
+      "digest": "4d5355e5e258d4df65561176c2c3dc559f9216d2e1a2b79b952c58f93cbb2941",
+      "format": "tar.gz",
+      "path": "zoxide",
+      "providers": [
+        {
+          "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/ajeetdsouza/zoxide",
+          "tag": "v0.11.0",
+          "name": "zoxide-0.11.0-aarch64-apple-darwin.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 565550,
+      "hash": "blake3",
+      "digest": "49fddf3c5b5e6cdfa075539e6281f301a0ed6b5f7f6859e12acb6abd4b471174",
+      "format": "tar.gz",
+      "path": "zoxide",
+      "providers": [
+        {
+          "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/ajeetdsouza/zoxide",
+          "tag": "v0.11.0",
+          "name": "zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 604473,
+      "hash": "blake3",
+      "digest": "7a3d90de967dc8cd7298d28060d825d4388c652fe953cc7b5c084677911207e5",
+      "format": "tar.gz",
+      "path": "zoxide",
+      "providers": [
+        {
+          "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/ajeetdsouza/zoxide",
+          "tag": "v0.11.0",
+          "name": "zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "nu",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 91807364,
+      "hash": "blake3",
+      "digest": "785531f3bce35464f299c20c6cee87fc4e6c05c3ec4f74e20e07069f3a199d64",
+      "format": "tar.gz",
+      "path": "nu-0.118.0-aarch64-apple-darwin/nu",
+      "providers": [
+        {
+          "url": "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/nushell/nushell",
+          "tag": "0.118.0",
+          "name": "nu-0.118.0-aarch64-apple-darwin.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 111069139,
+      "hash": "blake3",
+      "digest": "87422d0b962df80b1ebefaba3b76aee23c1686a35893002d5cf3e7853e81a81c",
+      "format": "tar.gz",
+      "path": "nu-0.118.0-aarch64-unknown-linux-musl/nu",
+      "providers": [
+        {
+          "url": "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/nushell/nushell",
+          "tag": "0.118.0",
+          "name": "nu-0.118.0-aarch64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 115858611,
+      "hash": "blake3",
+      "digest": "0ce6425ece07b71d6966cff049d951eeaa85f0388d2b87bf1c93cdacadba2014",
+      "format": "tar.gz",
+      "path": "nu-0.118.0-x86_64-unknown-linux-musl/nu",
+      "providers": [
+        {
+          "url": "https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/nushell/nushell",
+          "tag": "0.118.0",
+          "name": "nu-0.118.0-x86_64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}

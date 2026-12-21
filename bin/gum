@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "gum",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 4714088,
+      "hash": "blake3",
+      "digest": "5e440537561a8d21048e85f7eec9657566b6acf1cb991926903a7c0b88c6affb",
+      "format": "tar.gz",
+      "path": "gum_2.0.2_Darwin_arm64/gum",
+      "providers": [
+        {
+          "url": "https://github.com/charmbracelet/gum/releases/download/v2.0.2/gum_2.0.2_Darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/charmbracelet/gum",
+          "tag": "v2.0.2",
+          "name": "gum_2.0.2_Darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 4543876,
+      "hash": "blake3",
+      "digest": "ad86a11f7b185e3e866c3079512a04a136a028c5ad9a45ee5cbc57474ecd5a29",
+      "format": "tar.gz",
+      "path": "gum_2.0.2_Linux_arm64/gum",
+      "providers": [
+        {
+          "url": "https://github.com/charmbracelet/gum/releases/download/v2.0.2/gum_2.0.2_Linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/charmbracelet/gum",
+          "tag": "v2.0.2",
+          "name": "gum_2.0.2_Linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 4963495,
+      "hash": "blake3",
+      "digest": "4d31c4b8204356e7cc9453f68e00d666c22e43999f4504c7887db3ca2b150361",
+      "format": "tar.gz",
+      "path": "gum_2.0.2_Linux_x86_64/gum",
+      "providers": [
+        {
+          "url": "https://github.com/charmbracelet/gum/releases/download/v2.0.2/gum_2.0.2_Linux_x86_64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/charmbracelet/gum",
+          "tag": "v2.0.2",
+          "name": "gum_2.0.2_Linux_x86_64.tar.gz"
+        }
+      ]
+    }
+  }
+}

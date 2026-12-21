@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "crane",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 15441389,
+      "hash": "blake3",
+      "digest": "ecdfbdb9c85e1ba03cdb825abf8d15dda5975d38b694f4a91e102d116dd15ef9",
+      "format": "tar.gz",
+      "path": "crane",
+      "providers": [
+        {
+          "url": "https://github.com/google/go-containerregistry/releases/download/v0.22.1/go-containerregistry_Darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/google/go-containerregistry",
+          "tag": "v0.22.1",
+          "name": "go-containerregistry_Darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 14831376,
+      "hash": "blake3",
+      "digest": "7d649fb73584eea47aeca18ddd605b799f6d68b5f058588af4f297ef65034727",
+      "format": "tar.gz",
+      "path": "crane",
+      "providers": [
+        {
+          "url": "https://github.com/google/go-containerregistry/releases/download/v0.22.1/go-containerregistry_Linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/google/go-containerregistry",
+          "tag": "v0.22.1",
+          "name": "go-containerregistry_Linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 16496784,
+      "hash": "blake3",
+      "digest": "382a16aebe6d8b9ea184b664940f487fc1fdef054cf75f7e754416b1e55f7f98",
+      "format": "tar.gz",
+      "path": "crane",
+      "providers": [
+        {
+          "url": "https://github.com/google/go-containerregistry/releases/download/v0.22.1/go-containerregistry_Linux_x86_64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/google/go-containerregistry",
+          "tag": "v0.22.1",
+          "name": "go-containerregistry_Linux_x86_64.tar.gz"
+        }
+      ]
+    }
+  }
+}

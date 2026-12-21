@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "restic",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 12147949,
+      "hash": "blake3",
+      "digest": "d5684dcb32a22342572010f90396f5c0bf1319432af233e84ae89cad20321eb2",
+      "format": "bz2",
+      "path": "restic_0.20.0_darwin_arm64",
+      "providers": [
+        {
+          "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_darwin_arm64.bz2"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/restic/restic",
+          "tag": "v0.20.0",
+          "name": "restic_0.20.0_darwin_arm64.bz2"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 11274882,
+      "hash": "blake3",
+      "digest": "09060388479a1812591590dda34302ddb6506d3e6b83dac310d5ebb3df698b1d",
+      "format": "bz2",
+      "path": "restic_0.20.0_linux_arm64",
+      "providers": [
+        {
+          "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_linux_arm64.bz2"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/restic/restic",
+          "tag": "v0.20.0",
+          "name": "restic_0.20.0_linux_arm64.bz2"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 12639573,
+      "hash": "blake3",
+      "digest": "4c535c3b022e0f61b5bda0273615f5ac3bedeed00a20de09fcbe696781945924",
+      "format": "bz2",
+      "path": "restic_0.20.0_linux_amd64",
+      "providers": [
+        {
+          "url": "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_linux_amd64.bz2"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/restic/restic",
+          "tag": "v0.20.0",
+          "name": "restic_0.20.0_linux_amd64.bz2"
+        }
+      ]
+    }
+  }
+}

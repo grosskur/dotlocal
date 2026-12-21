@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "jj",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 11149953,
+      "hash": "blake3",
+      "digest": "2b662378df42e3120dbd391745a238c70b27810cb7a8f40d7b94444823b3b9f8",
+      "format": "tar.gz",
+      "path": "jj",
+      "providers": [
+        {
+          "url": "https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jj-vcs/jj",
+          "tag": "v0.48.0",
+          "name": "jj-v0.48.0-aarch64-apple-darwin.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 11520830,
+      "hash": "blake3",
+      "digest": "6bdfba496a4a026ebcc6b9b40c99fb5f8cfa50dd6c7f106eb7b735b5050ddeef",
+      "format": "tar.gz",
+      "path": "jj",
+      "providers": [
+        {
+          "url": "https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jj-vcs/jj",
+          "tag": "v0.48.0",
+          "name": "jj-v0.48.0-aarch64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 12296526,
+      "hash": "blake3",
+      "digest": "25375b1600a5cceca30a0e2d1ed961c5d80a1f868ac16bb291708970682bfd2b",
+      "format": "tar.gz",
+      "path": "jj",
+      "providers": [
+        {
+          "url": "https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jj-vcs/jj",
+          "tag": "v0.48.0",
+          "name": "jj-v0.48.0-x86_64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "dust",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 1054151,
+      "hash": "blake3",
+      "digest": "d28b095e2d20dfe1255e34380062be8dae762ad0b6bd2e4c40e48ad8b729668b",
+      "format": "tar.gz",
+      "path": "dust-v1.2.8-aarch64-apple-darwin/dust",
+      "providers": [
+        {
+          "url": "https://github.com/bootandy/dust/releases/download/v1.2.8/dust-v1.2.8-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/bootandy/dust",
+          "tag": "v1.2.8",
+          "name": "dust-v1.2.8-aarch64-apple-darwin.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 1135792,
+      "hash": "blake3",
+      "digest": "5173b03af03b7694362186115d066b9694911e09ef87705c43a742c898a820ae",
+      "format": "tar.gz",
+      "path": "dust-v1.2.8-aarch64-unknown-linux-musl/dust",
+      "providers": [
+        {
+          "url": "https://github.com/bootandy/dust/releases/download/v1.2.8/dust-v1.2.8-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/bootandy/dust",
+          "tag": "v1.2.8",
+          "name": "dust-v1.2.8-aarch64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 1260020,
+      "hash": "blake3",
+      "digest": "08efd42d379157e9e7f77c3a680fa7d0f870937cbc6daa797de4f78786271670",
+      "format": "tar.gz",
+      "path": "dust-v1.2.8-x86_64-unknown-linux-musl/dust",
+      "providers": [
+        {
+          "url": "https://github.com/bootandy/dust/releases/download/v1.2.8/dust-v1.2.8-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/bootandy/dust",
+          "tag": "v1.2.8",
+          "name": "dust-v1.2.8-x86_64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}

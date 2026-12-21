@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "k6",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 30571659,
+      "hash": "blake3",
+      "digest": "f91eddfaa1f000299d8d4ec1a0bac5931dea9102a2629e63340c5353cbc8e652",
+      "format": "zip",
+      "path": "k6-v2.4.0-macos-arm64/k6",
+      "providers": [
+        {
+          "url": "https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-macos-arm64.zip"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/grafana/k6",
+          "tag": "v2.4.0",
+          "name": "k6-v2.4.0-macos-arm64.zip"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 28735796,
+      "hash": "blake3",
+      "digest": "242a9500ce28d51803431f6b0d00eada21c57b24f3cceb2ca71526d12bc8f31a",
+      "format": "tar.gz",
+      "path": "k6-v2.4.0-linux-arm64/k6",
+      "providers": [
+        {
+          "url": "https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-linux-arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/grafana/k6",
+          "tag": "v2.4.0",
+          "name": "k6-v2.4.0-linux-arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 31274392,
+      "hash": "blake3",
+      "digest": "1915cd3c9a19915c35db6cb987d1504276f91fb84518d63c74e77732fb699bc4",
+      "format": "tar.gz",
+      "path": "k6-v2.4.0-linux-amd64/k6",
+      "providers": [
+        {
+          "url": "https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-linux-amd64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/grafana/k6",
+          "tag": "v2.4.0",
+          "name": "k6-v2.4.0-linux-amd64.tar.gz"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "helmfile",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 41422089,
+      "hash": "blake3",
+      "digest": "cdeb2865744502bc22247380a983178a55bae482f6ae55c51774c4cafb966c79",
+      "format": "tar.gz",
+      "path": "helmfile",
+      "providers": [
+        {
+          "url": "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/helmfile/helmfile",
+          "tag": "v1.9.0",
+          "name": "helmfile_1.9.0_darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 39453115,
+      "hash": "blake3",
+      "digest": "8bbf0b528bd2593247f93eab6e300fee75f3ecd099058b6ea4a77f2a73925cab",
+      "format": "tar.gz",
+      "path": "helmfile",
+      "providers": [
+        {
+          "url": "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/helmfile/helmfile",
+          "tag": "v1.9.0",
+          "name": "helmfile_1.9.0_linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 43835954,
+      "hash": "blake3",
+      "digest": "4bb0b9e3fc91ee92878c7add0fcf1050063dc645e7cd6bfeaf268a297ba661e4",
+      "format": "tar.gz",
+      "path": "helmfile",
+      "providers": [
+        {
+          "url": "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_amd64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/helmfile/helmfile",
+          "tag": "v1.9.0",
+          "name": "helmfile_1.9.0_linux_amd64.tar.gz"
+        }
+      ]
+    }
+  }
+}

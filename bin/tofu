@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "tofu",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 33004270,
+      "hash": "blake3",
+      "digest": "2f0f4def75bebb32d00aa2b3a2039f5c5104fc43f420c612b36c3f1d185a695f",
+      "format": "tar.gz",
+      "path": "tofu",
+      "providers": [
+        {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/opentofu/opentofu",
+          "tag": "v1.13.12",
+          "name": "tofu_1.13.12_darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 31354605,
+      "hash": "blake3",
+      "digest": "23a3f81c48557d20d0c49a7da9e2b9161cd4c1010b218cb6d33473a719dd4b91",
+      "format": "tar.gz",
+      "path": "tofu",
+      "providers": [
+        {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/opentofu/opentofu",
+          "tag": "v1.13.12",
+          "name": "tofu_1.13.12_linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 35172153,
+      "hash": "blake3",
+      "digest": "a86a5f69788c605fe77f8fac7afbf1758df3ae609136c24ba5244c3bb15905cc",
+      "format": "tar.gz",
+      "path": "tofu",
+      "providers": [
+        {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/opentofu/opentofu",
+          "tag": "v1.13.12",
+          "name": "tofu_1.13.12_linux_amd64.tar.gz"
+        }
+      ]
+    }
+  }
+}

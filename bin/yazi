@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "yazi",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 12434069,
+      "hash": "blake3",
+      "digest": "2ad72eef084bc362ee2b2d2b88ad48adb7be0b77464ccb718c55a3e145055fc3",
+      "format": "zip",
+      "path": "yazi-aarch64-apple-darwin/yazi",
+      "providers": [
+        {
+          "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-apple-darwin.zip"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/sxyazi/yazi",
+          "tag": "v26.9.1",
+          "name": "yazi-aarch64-apple-darwin.zip"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 14035517,
+      "hash": "blake3",
+      "digest": "2b616d7123984df0f883593b1c04b316e61c6812191d405f6c558d3d64127cf2",
+      "format": "zip",
+      "path": "yazi-aarch64-unknown-linux-musl/yazi",
+      "providers": [
+        {
+          "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-unknown-linux-musl.zip"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/sxyazi/yazi",
+          "tag": "v26.9.1",
+          "name": "yazi-aarch64-unknown-linux-musl.zip"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 14722461,
+      "hash": "blake3",
+      "digest": "6e5b56aa93750407882dc93bf1cb05927d03118967dea6183f77359fd6a0c009",
+      "format": "zip",
+      "path": "yazi-x86_64-unknown-linux-musl/yazi",
+      "providers": [
+        {
+          "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-musl.zip"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/sxyazi/yazi",
+          "tag": "v26.9.1",
+          "name": "yazi-x86_64-unknown-linux-musl.zip"
+        }
+      ]
+    }
+  }
+}

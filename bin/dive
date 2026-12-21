@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "dive",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 3856461,
+      "hash": "blake3",
+      "digest": "b2d31e2f2b36b549ef2d11d726bf45668391cc8e2844c1e903e6d2a3ddb60b9c",
+      "format": "tar.gz",
+      "path": "dive",
+      "providers": [
+        {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/wagoodman/dive",
+          "tag": "v0.13.1",
+          "name": "dive_0.13.1_darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 3704417,
+      "hash": "blake3",
+      "digest": "a770477b2b4ebe1abae62be6934bb8aca8d405ef9c63bb22ff3204ad5dd5c062",
+      "format": "tar.gz",
+      "path": "dive",
+      "providers": [
+        {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/wagoodman/dive",
+          "tag": "v0.13.1",
+          "name": "dive_0.13.1_linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 4026656,
+      "hash": "blake3",
+      "digest": "ce7f5d08815c7372c8a4e7ae7b50ba8bcaf587409f8d3efcdbfccd93beb4ce3d",
+      "format": "tar.gz",
+      "path": "dive",
+      "providers": [
+        {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_linux_amd64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/wagoodman/dive",
+          "tag": "v0.13.1",
+          "name": "dive_0.13.1_linux_amd64.tar.gz"
+        }
+      ]
+    }
+  }
+}

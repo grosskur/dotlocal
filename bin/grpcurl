@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "grpcurl",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 9513972,
+      "hash": "blake3",
+      "digest": "f76ce431d3bea7a4d323a634977968a84448e31b99f0cef55981347776ef3552",
+      "format": "tar.gz",
+      "path": "grpcurl",
+      "providers": [
+        {
+          "url": "https://github.com/fullstorydev/grpcurl/releases/download/v1.9.4/grpcurl_1.9.4_osx_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/fullstorydev/grpcurl",
+          "tag": "v1.9.4",
+          "name": "grpcurl_1.9.4_osx_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 9026859,
+      "hash": "blake3",
+      "digest": "ef7da681c5640a777007a7174138d258e346b0efeeb629f098f5c29b4c8f71c9",
+      "format": "tar.gz",
+      "path": "grpcurl",
+      "providers": [
+        {
+          "url": "https://github.com/fullstorydev/grpcurl/releases/download/v1.9.4/grpcurl_1.9.4_linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/fullstorydev/grpcurl",
+          "tag": "v1.9.4",
+          "name": "grpcurl_1.9.4_linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 9968722,
+      "hash": "blake3",
+      "digest": "811d79b90a2e90cad69965918f221dc837a090045fff7cb03f57f9523c76974a",
+      "format": "tar.gz",
+      "path": "grpcurl",
+      "providers": [
+        {
+          "url": "https://github.com/fullstorydev/grpcurl/releases/download/v1.9.4/grpcurl_1.9.4_linux_x86_64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/fullstorydev/grpcurl",
+          "tag": "v1.9.4",
+          "name": "grpcurl_1.9.4_linux_x86_64.tar.gz"
+        }
+      ]
+    }
+  }
+}

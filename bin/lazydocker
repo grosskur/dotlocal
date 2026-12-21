@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "lazydocker",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 4747624,
+      "hash": "blake3",
+      "digest": "0534995a183a0832b4b4b31175fd384fdc5bb0ad17e71014c4b0bb09c96f2238",
+      "format": "tar.gz",
+      "path": "lazydocker",
+      "providers": [
+        {
+          "url": "https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Darwin_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jesseduffield/lazydocker",
+          "tag": "v0.25.2",
+          "name": "lazydocker_0.25.2_Darwin_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 4548216,
+      "hash": "blake3",
+      "digest": "94205286deec1b0a7ace340c7748def381a12625d62515ffad4fc918c3237147",
+      "format": "tar.gz",
+      "path": "lazydocker",
+      "providers": [
+        {
+          "url": "https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Linux_arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jesseduffield/lazydocker",
+          "tag": "v0.25.2",
+          "name": "lazydocker_0.25.2_Linux_arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 4934171,
+      "hash": "blake3",
+      "digest": "8483fd9de4ea0bc50a823998375442174e17dddae953ff9a04adc737f84db82c",
+      "format": "tar.gz",
+      "path": "lazydocker",
+      "providers": [
+        {
+          "url": "https://github.com/jesseduffield/lazydocker/releases/download/v0.25.2/lazydocker_0.25.2_Linux_x86_64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jesseduffield/lazydocker",
+          "tag": "v0.25.2",
+          "name": "lazydocker_0.25.2_Linux_x86_64.tar.gz"
+        }
+      ]
+    }
+  }
+}

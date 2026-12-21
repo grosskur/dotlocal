@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "gping",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 1225081,
+      "hash": "blake3",
+      "digest": "994fdee7ec1e7038091b0219f86dde8f1e6833b78db547d6f1e62a89fca117e3",
+      "format": "tar.gz",
+      "path": "gping",
+      "providers": [
+        {
+          "url": "https://github.com/orf/gping/releases/download/gping-v1.21.0/gping-macOS-arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/orf/gping",
+          "tag": "gping-v1.21.0",
+          "name": "gping-macOS-arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 1373998,
+      "hash": "blake3",
+      "digest": "fe2640bde04146181fd844331a1543093d75c7e3ae6d33ad9c30d657fc5b5d21",
+      "format": "tar.gz",
+      "path": "gping",
+      "providers": [
+        {
+          "url": "https://github.com/orf/gping/releases/download/gping-v1.21.0/gping-Linux-musl-arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/orf/gping",
+          "tag": "gping-v1.21.0",
+          "name": "gping-Linux-musl-arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 1478569,
+      "hash": "blake3",
+      "digest": "67ce1183046cbdd2963e2799002bd0e091bbc4ece6cca70c864bcd481f517dd9",
+      "format": "tar.gz",
+      "path": "gping",
+      "providers": [
+        {
+          "url": "https://github.com/orf/gping/releases/download/gping-v1.21.0/gping-Linux-musl-x86_64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/orf/gping",
+          "tag": "gping-v1.21.0",
+          "name": "gping-Linux-musl-x86_64.tar.gz"
+        }
+      ]
+    }
+  }
+}

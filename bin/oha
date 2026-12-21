@@ -1,0 +1,58 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "oha",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 9538128,
+      "hash": "blake3",
+      "digest": "ab574895b6de4b00c2165a8141ba0f0a0d15378b32bfd9ff2f259dd52eb685fa",
+      "path": "oha-macos-arm64",
+      "providers": [
+        {
+          "url": "https://github.com/hatoo/oha/releases/download/v1.17.0/oha-macos-arm64"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/hatoo/oha",
+          "tag": "v1.17.0",
+          "name": "oha-macos-arm64"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 10621064,
+      "hash": "blake3",
+      "digest": "5ea6380254ddc13d4b850be8142bd72fd45da77d0d37ab0b0d0117ccf44c7844",
+      "path": "oha-linux-arm64",
+      "providers": [
+        {
+          "url": "https://github.com/hatoo/oha/releases/download/v1.17.0/oha-linux-arm64"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/hatoo/oha",
+          "tag": "v1.17.0",
+          "name": "oha-linux-arm64"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 12529488,
+      "hash": "blake3",
+      "digest": "d8ae80e786aa6bc9dbfef2023881a949037091d505b70d1712c3e8f0c828acf2",
+      "path": "oha-linux-amd64",
+      "providers": [
+        {
+          "url": "https://github.com/hatoo/oha/releases/download/v1.17.0/oha-linux-amd64"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/hatoo/oha",
+          "tag": "v1.17.0",
+          "name": "oha-linux-amd64"
+        }
+      ]
+    }
+  }
+}
