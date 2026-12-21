@@ -1,4 +1,5 @@
 /.envdir/
+/bin/agy
 /bin/claude
 /bin/codex
 /bin/gcloud
