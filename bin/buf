@@ -4,52 +4,52 @@
   "name": "buf",
   "platforms": {
     "macos-aarch64": {
-      "size": 45408338,
+      "size": 49293218,
       "hash": "blake3",
-      "digest": "d3aa5875012bd4cca0fa92a00a0a490bd5202ce94f19b63521cf4584276286f7",
+      "digest": "67c8de63d77fa1759cd142857ca24fb118fd32dbccf456603a993bbc01321485",
       "path": "buf-Darwin-arm64",
       "providers": [
         {
-          "url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Darwin-arm64"
+          "url": "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Darwin-arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/bufbuild/buf",
-          "tag": "v1.75.0",
+          "tag": "v1.76.0",
           "name": "buf-Darwin-arm64"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 43843744,
+      "size": 47644832,
       "hash": "blake3",
-      "digest": "50770e77c481021f9f6ce130b32ea142a95e412674e95dffa97a5cefc7471755",
+      "digest": "740fba2d54cb62dcfaef937d783dab8e9aefb686a35729d3a239489d4c335367",
       "path": "buf-Linux-aarch64",
       "providers": [
         {
-          "url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Linux-aarch64"
+          "url": "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Linux-aarch64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/bufbuild/buf",
-          "tag": "v1.75.0",
+          "tag": "v1.76.0",
           "name": "buf-Linux-aarch64"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 46764192,
+      "size": 50593952,
       "hash": "blake3",
-      "digest": "1135fcf0369962096dd4f932bc4c8b0b57666e76f94ba4017775887fde38e049",
+      "digest": "e50c2479cc3278e39d9c439ebde29cc6e271e0765319d7ceb46cf85ac4384b5f",
       "path": "buf-Linux-x86_64",
       "providers": [
         {
-          "url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Linux-x86_64"
+          "url": "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Linux-x86_64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/bufbuild/buf",
-          "tag": "v1.75.0",
+          "tag": "v1.76.0",
           "name": "buf-Linux-x86_64"
         }
       ]

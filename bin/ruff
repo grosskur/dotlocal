@@ -4,73 +4,73 @@
   "name": "ruff",
   "platforms": {
     "macos-aarch64": {
-      "size": 9356803,
+      "size": 9501900,
       "hash": "blake3",
-      "digest": "e2369e606fcc8c6996fbca980362ae846c1498527403f0434892b896a6218af8",
+      "digest": "5f58e349151b48bc73d698f4e93a4ee681d0d3cefb075b117eba06d48b3a514f",
       "format": "tar.gz",
       "path": "ruff-aarch64-apple-darwin/ruff",
       "providers": [
         {
-          "url": "https://github.com/astral-sh/ruff/releases/download/0.17.3/ruff-aarch64-apple-darwin.tar.gz"
+          "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-apple-darwin.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/astral-sh/ruff",
-          "tag": "0.17.3",
+          "tag": "0.17.8",
           "name": "ruff-aarch64-apple-darwin.tar.gz"
         }
       ]
     },
     "macos-x86_64": {
-      "size": 10117731,
+      "size": 10179737,
       "hash": "blake3",
-      "digest": "0325f61babce341828ae68cc92ca17b358af9e17a5c69ee1cfc7c494cd030baa",
+      "digest": "e333754996a364955e0d0e46a02361503c353a83bda3c94b9ebc852d43204587",
       "format": "tar.gz",
       "path": "ruff-x86_64-apple-darwin/ruff",
       "providers": [
         {
-          "url": "https://github.com/astral-sh/ruff/releases/download/0.17.3/ruff-x86_64-apple-darwin.tar.gz"
+          "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-apple-darwin.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/astral-sh/ruff",
-          "tag": "0.17.3",
+          "tag": "0.17.8",
           "name": "ruff-x86_64-apple-darwin.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 9577709,
+      "size": 9721008,
       "hash": "blake3",
-      "digest": "229a5c58ed03a28f134d0588013cabced4570563b446aa620bf74eda24593e2f",
+      "digest": "82c3afd3a87b719d98a1141a3ecfb5f484b1c45e9475c0b1ed3a9ea29ff1388e",
       "format": "tar.gz",
       "path": "ruff-aarch64-unknown-linux-gnu/ruff",
       "providers": [
         {
-          "url": "https://github.com/astral-sh/ruff/releases/download/0.17.3/ruff-aarch64-unknown-linux-gnu.tar.gz"
+          "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-gnu.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/astral-sh/ruff",
-          "tag": "0.17.3",
+          "tag": "0.17.8",
           "name": "ruff-aarch64-unknown-linux-gnu.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 10186321,
+      "size": 10288236,
       "hash": "blake3",
-      "digest": "a02f543d9272079a7e7943f3fbb42cbb1c548a9cbd5c3b7b70410383bab2ad99",
+      "digest": "ca8f7d7a92c6099b9a2a870a30272fa0d85ed19c725b9bee9acd555c27697b7a",
       "format": "tar.gz",
       "path": "ruff-x86_64-unknown-linux-gnu/ruff",
       "providers": [
         {
-          "url": "https://github.com/astral-sh/ruff/releases/download/0.17.3/ruff-x86_64-unknown-linux-gnu.tar.gz"
+          "url": "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-gnu.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/astral-sh/ruff",
-          "tag": "0.17.3",
+          "tag": "0.17.8",
           "name": "ruff-x86_64-unknown-linux-gnu.tar.gz"
         }
       ]

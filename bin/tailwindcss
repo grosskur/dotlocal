@@ -4,52 +4,52 @@
   "name": "tailwindcss",
   "platforms": {
     "macos-aarch64": {
-      "size": 79826018,
+      "size": 84303218,
       "hash": "blake3",
-      "digest": "bf0dbb3a40df744a3a16ca6a82a3518238b49db6fe3985e1380ade88ca1fc2ab",
+      "digest": "865edf2d2a86b61859348e0a2ea5e1418f226a36c9ca2fb6dfcd8e2239d9f34b",
       "path": "tailwindcss-macos-arm64",
       "providers": [
         {
-          "url": "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.3/tailwindcss-macos-arm64"
+          "url": "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-macos-arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/tailwindlabs/tailwindcss",
-          "tag": "v4.3.3",
+          "tag": "v4.3.5",
           "name": "tailwindcss-macos-arm64"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 109881488,
+      "size": 106613544,
       "hash": "blake3",
-      "digest": "f3ac8fd1fc428db693a9936038219460f3bba31df2f907d685711721709da0ef",
+      "digest": "8896a589c839fd498f25083a4c6b11dbc797f2438b8ebb041ea6fa24b738a1ee",
       "path": "tailwindcss-linux-arm64",
       "providers": [
         {
-          "url": "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.3/tailwindcss-linux-arm64"
+          "url": "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-linux-arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/tailwindlabs/tailwindcss",
-          "tag": "v4.3.3",
+          "tag": "v4.3.5",
           "name": "tailwindcss-linux-arm64"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 111749248,
+      "size": 108967904,
       "hash": "blake3",
-      "digest": "56cfe3c256b8e4b9bfbd2321d30335885a47889a6a8dcc4a35a36cf0c238ef38",
+      "digest": "5fdd2da0dbaf343c33db5a10323285f21681b963a420a74b25616ff3ecaee4d4",
       "path": "tailwindcss-linux-x64",
       "providers": [
         {
-          "url": "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.3/tailwindcss-linux-x64"
+          "url": "https://github.com/tailwindlabs/tailwindcss/releases/download/v4.3.5/tailwindcss-linux-x64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/tailwindlabs/tailwindcss",
-          "tag": "v4.3.3",
+          "tag": "v4.3.5",
           "name": "tailwindcss-linux-x64"
         }
       ]

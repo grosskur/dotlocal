@@ -4,56 +4,56 @@
   "name": "golangci-lint",
   "platforms": {
     "macos-aarch64": {
-      "size": 14858012,
+      "size": 14962776,
       "hash": "blake3",
-      "digest": "fd5d7a060432ac35de92ff039b3e95feea5fac027560271e2ab25940b0bf8abd",
+      "digest": "0b228b20eb94d37a01fdb3641c2c0b13c575ecc148f283437b4e84c933a75b4a",
       "format": "tar.gz",
-      "path": "golangci-lint-2.15.0-darwin-arm64/golangci-lint",
+      "path": "golangci-lint-2.16.0-darwin-arm64/golangci-lint",
       "providers": [
         {
-          "url": "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-darwin-arm64.tar.gz"
+          "url": "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-darwin-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/golangci/golangci-lint",
-          "tag": "v2.15.0",
-          "name": "golangci-lint-2.15.0-darwin-arm64.tar.gz"
+          "tag": "v2.16.0",
+          "name": "golangci-lint-2.16.0-darwin-arm64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 14141514,
+      "size": 14235442,
       "hash": "blake3",
-      "digest": "917c72aebc6ca1ca9895b4125fe585e53ebc5a42a095e4817be2641edb23fb58",
+      "digest": "3cb8a96cd109af3f034ae39949acd129dd37d3a248dcbf78954fa1cece9275b3",
       "format": "tar.gz",
-      "path": "golangci-lint-2.15.0-linux-arm64/golangci-lint",
+      "path": "golangci-lint-2.16.0-linux-arm64/golangci-lint",
       "providers": [
         {
-          "url": "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-linux-arm64.tar.gz"
+          "url": "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-linux-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/golangci/golangci-lint",
-          "tag": "v2.15.0",
-          "name": "golangci-lint-2.15.0-linux-arm64.tar.gz"
+          "tag": "v2.16.0",
+          "name": "golangci-lint-2.16.0-linux-arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 15585535,
+      "size": 15704903,
       "hash": "blake3",
-      "digest": "3b2d1493d1759db7d33f82210654125cc7a7b8513f6dc07ea1bc28af250e2a59",
+      "digest": "ad275203d3385dfbd079d2c5a4c3f3465714ce184463f4c6b4b9d9edee907147",
       "format": "tar.gz",
-      "path": "golangci-lint-2.15.0-linux-amd64/golangci-lint",
+      "path": "golangci-lint-2.16.0-linux-amd64/golangci-lint",
       "providers": [
         {
-          "url": "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-linux-amd64.tar.gz"
+          "url": "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-linux-amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/golangci/golangci-lint",
-          "tag": "v2.15.0",
-          "name": "golangci-lint-2.15.0-linux-amd64.tar.gz"
+          "tag": "v2.16.0",
+          "name": "golangci-lint-2.16.0-linux-amd64.tar.gz"
         }
       ]
     }

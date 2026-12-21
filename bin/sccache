@@ -4,56 +4,56 @@
   "name": "sccache",
   "platforms": {
     "macos-aarch64": {
-      "size": 8161190,
+      "size": 8808753,
       "hash": "blake3",
-      "digest": "9202f015ad3de3d1523696b092a371cb0135e2e42dd13a57950abcc8a3037c2e",
+      "digest": "748d3c761bcf6e33b02631a8cd04bb82e42899694a9f521c072d51ec2a696830",
       "format": "tar.gz",
-      "path": "sccache-v0.19.0-aarch64-apple-darwin/sccache",
+      "path": "sccache-v0.22.0-aarch64-apple-darwin/sccache",
       "providers": [
         {
-          "url": "https://github.com/mozilla/sccache/releases/download/v0.19.0/sccache-v0.19.0-aarch64-apple-darwin.tar.gz"
+          "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-aarch64-apple-darwin.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/mozilla/sccache",
-          "tag": "v0.19.0",
-          "name": "sccache-v0.19.0-aarch64-apple-darwin.tar.gz"
+          "tag": "v0.22.0",
+          "name": "sccache-v0.22.0-aarch64-apple-darwin.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 9122840,
+      "size": 9251525,
       "hash": "blake3",
-      "digest": "60d4754a6adb3c73121a8197278471c77aab85cde978a6c9486e95d3318c19f2",
+      "digest": "3e89a65bb7935f847097820fd72c95c4ec0d4e9d8276f11be81d79a8d6a2de94",
       "format": "tar.gz",
-      "path": "sccache-v0.19.0-aarch64-unknown-linux-musl/sccache",
+      "path": "sccache-v0.22.0-aarch64-unknown-linux-musl/sccache",
       "providers": [
         {
-          "url": "https://github.com/mozilla/sccache/releases/download/v0.19.0/sccache-v0.19.0-aarch64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-aarch64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/mozilla/sccache",
-          "tag": "v0.19.0",
-          "name": "sccache-v0.19.0-aarch64-unknown-linux-musl.tar.gz"
+          "tag": "v0.22.0",
+          "name": "sccache-v0.22.0-aarch64-unknown-linux-musl.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 9879308,
+      "size": 10849266,
       "hash": "blake3",
-      "digest": "e3f2e50a53599f24ec0c54b6fcc342cdd86f11bf9a8f10a124eae87cddc20126",
+      "digest": "552508e3a8ce4ee68278fde01f1370276bbd6df4bd6931d5749f325de8611bf5",
       "format": "tar.gz",
-      "path": "sccache-v0.19.0-x86_64-unknown-linux-musl/sccache",
+      "path": "sccache-v0.22.0-x86_64-unknown-linux-musl/sccache",
       "providers": [
         {
-          "url": "https://github.com/mozilla/sccache/releases/download/v0.19.0/sccache-v0.19.0-x86_64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/mozilla/sccache/releases/download/v0.22.0/sccache-v0.22.0-x86_64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/mozilla/sccache",
-          "tag": "v0.19.0",
-          "name": "sccache-v0.19.0-x86_64-unknown-linux-musl.tar.gz"
+          "tag": "v0.22.0",
+          "name": "sccache-v0.22.0-x86_64-unknown-linux-musl.tar.gz"
         }
       ]
     }

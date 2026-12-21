@@ -4,55 +4,55 @@
   "name": "fresh",
   "platforms": {
     "macos-aarch64": {
-      "size": 10604712,
+      "size": 16468748,
       "hash": "blake3",
-      "digest": "c9efc6412ae716d77117ee607b1656c93b5ceede63eec8b4af993ebfc9f359a7",
+      "digest": "c475d1b10f67396b8c64600cdb53f48c626a60c993bead4dc839effc8f30d2fd",
       "format": "tar.xz",
       "path": "fresh-editor-aarch64-apple-darwin/fresh",
       "providers": [
         {
-          "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.7/fresh-editor-aarch64-apple-darwin.tar.xz"
+          "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.13/fresh-editor-aarch64-apple-darwin.tar.xz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sinelaw/fresh",
-          "tag": "v0.5.7",
+          "tag": "v0.5.13",
           "name": "fresh-editor-aarch64-apple-darwin.tar.xz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 11987424,
+      "size": 18047276,
       "hash": "blake3",
-      "digest": "12de233376e6298625d8459a9e3997f57e8f668cda28f6b81cd9581bede072c4",
+      "digest": "83101564cd9d057f484af6678790484cb5ebbd5e4abf1ceaf8874f9f2cfd2cd1",
       "format": "tar.xz",
       "path": "fresh-editor-aarch64-unknown-linux-gnu/fresh",
       "providers": [
         {
-          "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.7/fresh-editor-aarch64-unknown-linux-gnu.tar.xz"
+          "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.13/fresh-editor-aarch64-unknown-linux-gnu.tar.xz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sinelaw/fresh",
-          "tag": "v0.5.7",
+          "tag": "v0.5.13",
           "name": "fresh-editor-aarch64-unknown-linux-gnu.tar.xz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 11771992,
+      "size": 17758980,
       "hash": "blake3",
-      "digest": "cf83a6d42c2bcef1727de11338fb5b032f281682b63456435ffe83bf1d1f612f",
+      "digest": "02a9c29d99e1723910e1f416268e9373aec12c571741aa74915593e16250896d",
       "format": "tar.xz",
       "path": "fresh-editor-x86_64-unknown-linux-gnu/fresh",
       "providers": [
         {
-          "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.7/fresh-editor-x86_64-unknown-linux-gnu.tar.xz"
+          "url": "https://github.com/sinelaw/fresh/releases/download/v0.5.13/fresh-editor-x86_64-unknown-linux-gnu.tar.xz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sinelaw/fresh",
-          "tag": "v0.5.7",
+          "tag": "v0.5.13",
           "name": "fresh-editor-x86_64-unknown-linux-gnu.tar.xz"
         }
       ]

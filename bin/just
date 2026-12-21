@@ -4,56 +4,56 @@
   "name": "just",
   "platforms": {
     "macos-aarch64": {
-      "size": 2174952,
+      "size": 2384689,
       "hash": "blake3",
-      "digest": "2f0ec62b393d69332f4fa6a75a4f3ddf32eaf98f9e320769d9cfa8fd711adf70",
+      "digest": "6c89c2c90c2b656686ac0a7bb45e1e30c3a9acf38c62ca8db6f81db863702795",
       "format": "tar.gz",
       "path": "just",
       "providers": [
         {
-          "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-apple-darwin.tar.gz"
+          "url": "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-apple-darwin.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/casey/just",
-          "tag": "1.59.0",
-          "name": "just-1.59.0-aarch64-apple-darwin.tar.gz"
+          "tag": "1.60.0",
+          "name": "just-1.60.0-aarch64-apple-darwin.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 2343258,
+      "size": 2553285,
       "hash": "blake3",
-      "digest": "afb69f25939097296b45c74bdab06ff8d1085152bd213b22d1b5f626948c1bfa",
+      "digest": "d466615162c7ad3535305541d01687c835e9d989898e6798b2b220297f60155d",
       "format": "tar.gz",
       "path": "just",
       "providers": [
         {
-          "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/casey/just",
-          "tag": "1.59.0",
-          "name": "just-1.59.0-aarch64-unknown-linux-musl.tar.gz"
+          "tag": "1.60.0",
+          "name": "just-1.60.0-aarch64-unknown-linux-musl.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 2572537,
+      "size": 2806920,
       "hash": "blake3",
-      "digest": "37d22e85e3e950f8e03c85cc8572a60d17325b481bdd1184b9cc1e0c52540516",
+      "digest": "8e0b9a872b90ff2dd287b958ef8b620a8121ed11096a07eea513e6bc531d5fa5",
       "format": "tar.gz",
       "path": "just",
       "providers": [
         {
-          "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/casey/just",
-          "tag": "1.59.0",
-          "name": "just-1.59.0-x86_64-unknown-linux-musl.tar.gz"
+          "tag": "1.60.0",
+          "name": "just-1.60.0-x86_64-unknown-linux-musl.tar.gz"
         }
       ]
     }

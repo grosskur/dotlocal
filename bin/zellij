@@ -4,55 +4,55 @@
   "name": "zellij",
   "platforms": {
     "macos-aarch64": {
-      "size": 11899006,
+      "size": 31593980,
       "hash": "blake3",
-      "digest": "6e0550a301d99d22880e2d3353e0a226f41f728d311960b5c2b9e2bda842f30e",
+      "digest": "2c0e53a753e2c20518fe64d4120f11159b91c15ec9fba9df8d1848373c7fad2d",
       "format": "tar.gz",
       "path": "zellij",
       "providers": [
         {
-          "url": "https://github.com/zellij-org/zellij/releases/download/v0.45.1/zellij-no-web-aarch64-apple-darwin.tar.gz"
+          "url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-aarch64-apple-darwin.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/zellij-org/zellij",
-          "tag": "v0.45.1",
+          "tag": "v0.46.1",
           "name": "zellij-no-web-aarch64-apple-darwin.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 14489265,
+      "size": 32925765,
       "hash": "blake3",
-      "digest": "8c2ca11fccc734888cd705e9f870a272209034521f6fe60dcd84cd83da47fe5c",
+      "digest": "8efee6735e9be86228dd3d924b72f08ced62ccef994c7ce59e3777e6b1430c41",
       "format": "tar.gz",
       "path": "zellij",
       "providers": [
         {
-          "url": "https://github.com/zellij-org/zellij/releases/download/v0.45.1/zellij-no-web-aarch64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-aarch64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/zellij-org/zellij",
-          "tag": "v0.45.1",
+          "tag": "v0.46.1",
           "name": "zellij-no-web-aarch64-unknown-linux-musl.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 14961925,
+      "size": 33778975,
       "hash": "blake3",
-      "digest": "8b0c956fcdee5b994d25e7e8b8607df57ec6ab18ce354b172c39976f6d4d10e3",
+      "digest": "58f36cc9bdd5cd55995637ef4c3c110e996a4dec8b7bd71a6b458094d53e9a5f",
       "format": "tar.gz",
       "path": "zellij",
       "providers": [
         {
-          "url": "https://github.com/zellij-org/zellij/releases/download/v0.45.1/zellij-no-web-x86_64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-x86_64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/zellij-org/zellij",
-          "tag": "v0.45.1",
+          "tag": "v0.46.1",
           "name": "zellij-no-web-x86_64-unknown-linux-musl.tar.gz"
         }
       ]

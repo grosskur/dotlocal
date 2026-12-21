@@ -6,16 +6,16 @@
     "macos-aarch64": {
       "size": 7402354,
       "hash": "blake3",
-      "digest": "07217431b542d4de077995023cbcb1af1c449b914b92b9cf910eb965db2bf8b5",
+      "digest": "303ab5b820204f8450bd4087e38fc99bb4cadf1a99d1b162ec86efda816c8392",
       "path": "bazelisk-darwin-arm64",
       "providers": [
         {
-          "url": "https://github.com/bazelbuild/bazelisk/releases/download/v1.30.0/bazelisk-darwin-arm64"
+          "url": "https://github.com/bazelbuild/bazelisk/releases/download/v1.31.0/bazelisk-darwin-arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/bazelbuild/bazelisk",
-          "tag": "v1.30.0",
+          "tag": "v1.31.0",
           "name": "bazelisk-darwin-arm64"
         }
       ]
@@ -23,16 +23,16 @@
     "linux-aarch64": {
       "size": 7209120,
       "hash": "blake3",
-      "digest": "49bd3efb35f56802bb3f376125abc6c2b9807b844715050356befde283f620ef",
+      "digest": "bb42e46d5fde1f343450d7e6183c8d55b81057c82994c5c8813fa6dc3a9336ec",
       "path": "bazelisk-linux-arm64",
       "providers": [
         {
-          "url": "https://github.com/bazelbuild/bazelisk/releases/download/v1.30.0/bazelisk-linux-arm64"
+          "url": "https://github.com/bazelbuild/bazelisk/releases/download/v1.31.0/bazelisk-linux-arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/bazelbuild/bazelisk",
-          "tag": "v1.30.0",
+          "tag": "v1.31.0",
           "name": "bazelisk-linux-arm64"
         }
       ]
@@ -40,16 +40,16 @@
     "linux-x86_64": {
       "size": 7823520,
       "hash": "blake3",
-      "digest": "4d5fa9a5427757eeccbc50ab1bb2e8b9b2627aa8aa163f70098a9985e68f6373",
+      "digest": "95f7b9f5580214ff1133e8019622d0f70da425eefe0bd766c377584348d71d8a",
       "path": "bazelisk-linux-amd64",
       "providers": [
         {
-          "url": "https://github.com/bazelbuild/bazelisk/releases/download/v1.30.0/bazelisk-linux-amd64"
+          "url": "https://github.com/bazelbuild/bazelisk/releases/download/v1.31.0/bazelisk-linux-amd64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/bazelbuild/bazelisk",
-          "tag": "v1.30.0",
+          "tag": "v1.31.0",
           "name": "bazelisk-linux-amd64"
         }
       ]

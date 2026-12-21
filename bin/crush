@@ -4,56 +4,56 @@
   "name": "crush",
   "platforms": {
     "macos-aarch64": {
-      "size": 26204394,
+      "size": 31285941,
       "hash": "blake3",
-      "digest": "37e33051b209d104ac1f63519eed003e08eca4bedc1a69274fe2a333051b474f",
+      "digest": "1ffb737dd988c046c9a02fc142a7b6d937ff91a090b07f962c25a9f2c2c3ecbb",
       "format": "tar.gz",
-      "path": "crush_0.99.0_Darwin_arm64/crush",
+      "path": "crush_1.1.0_Darwin_arm64/crush",
       "providers": [
         {
-          "url": "https://github.com/charmbracelet/crush/releases/download/v0.99.0/crush_0.99.0_Darwin_arm64.tar.gz"
+          "url": "https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Darwin_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/charmbracelet/crush",
-          "tag": "v0.99.0",
-          "name": "crush_0.99.0_Darwin_arm64.tar.gz"
+          "tag": "v1.1.0",
+          "name": "crush_1.1.0_Darwin_arm64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 24858221,
+      "size": 29756191,
       "hash": "blake3",
-      "digest": "6ba404aa299d48587e0a57df2b15fc234914c31e1b3832b028f9f4dd082b7ee7",
+      "digest": "526b1061a4f05fa05ad40ac6f193f1bcd0419ff31ebc5eff8147b0dbe038b5bc",
       "format": "tar.gz",
-      "path": "crush_0.99.0_Linux_arm64/crush",
+      "path": "crush_1.1.0_Linux_arm64/crush",
       "providers": [
         {
-          "url": "https://github.com/charmbracelet/crush/releases/download/v0.99.0/crush_0.99.0_Linux_arm64.tar.gz"
+          "url": "https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/charmbracelet/crush",
-          "tag": "v0.99.0",
-          "name": "crush_0.99.0_Linux_arm64.tar.gz"
+          "tag": "v1.1.0",
+          "name": "crush_1.1.0_Linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 26938863,
+      "size": 32265524,
       "hash": "blake3",
-      "digest": "e0c4e83b0eccd5eef0c1b83189bc9ec7f217d986d5ad6daee63649c4abfc789c",
+      "digest": "aa777b679002e472959a3a6696e33cb23e0f7636d14aacbcb6a80201c2937f76",
       "format": "tar.gz",
-      "path": "crush_0.99.0_Linux_x86_64/crush",
+      "path": "crush_1.1.0_Linux_x86_64/crush",
       "providers": [
         {
-          "url": "https://github.com/charmbracelet/crush/releases/download/v0.99.0/crush_0.99.0_Linux_x86_64.tar.gz"
+          "url": "https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Linux_x86_64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/charmbracelet/crush",
-          "tag": "v0.99.0",
-          "name": "crush_0.99.0_Linux_x86_64.tar.gz"
+          "tag": "v1.1.0",
+          "name": "crush_1.1.0_Linux_x86_64.tar.gz"
         }
       ]
     }

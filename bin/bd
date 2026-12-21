@@ -4,56 +4,56 @@
   "name": "bd",
   "platforms": {
     "macos-aarch64": {
-      "size": 48489548,
+      "size": 51016560,
       "hash": "blake3",
-      "digest": "c9f584c9b7757e423f8099e384581fc072d0df5db8f2ea9c32ce7e4ace3843dc",
+      "digest": "af42a04ea4603efc853070729de2dad2215b6dadd962f863691d62d8fa2d43f9",
       "format": "tar.gz",
       "path": "bd",
       "providers": [
         {
-          "url": "https://github.com/gastownhall/beads/releases/download/v1.3.2/beads_1.3.2_darwin_arm64.tar.gz"
+          "url": "https://github.com/gastownhall/beads/releases/download/v1.4.0/beads_1.4.0_darwin_arm64.tar.gz"
         },
         {
           "type": "github-release",
-          "repo": "https://github.com/steveyegge/beads",
-          "tag": "v1.3.2",
-          "name": "beads_1.3.2_darwin_arm64.tar.gz"
+          "repo": "https://github.com/gastownhall/beads",
+          "tag": "v1.4.0",
+          "name": "beads_1.4.0_darwin_arm64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 49449677,
+      "size": 52055818,
       "hash": "blake3",
-      "digest": "a7b048ca8f63ecc0ce5ddd9579b8b50edc9fe9997cbeed9570fa5ca14efc868a",
+      "digest": "0166c577b6a6aa5e8f1cd2cd27efb0e10735f53e3211decd458f515fc8d9fe2d",
       "format": "tar.gz",
       "path": "bd",
       "providers": [
         {
-          "url": "https://github.com/gastownhall/beads/releases/download/v1.3.2/beads_1.3.2_linux_arm64.tar.gz"
+          "url": "https://github.com/gastownhall/beads/releases/download/v1.4.0/beads_1.4.0_linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
-          "repo": "https://github.com/steveyegge/beads",
-          "tag": "v1.3.2",
-          "name": "beads_1.3.2_linux_arm64.tar.gz"
+          "repo": "https://github.com/gastownhall/beads",
+          "tag": "v1.4.0",
+          "name": "beads_1.4.0_linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 53348580,
+      "size": 56216877,
       "hash": "blake3",
-      "digest": "c50973eb6b1815fee2dad8b04319c8a176982c14e3e44e82c6da7cf8f0a5791e",
+      "digest": "40688736f78edab795b346713d549926473c463212507ebe195e6c1c749c98e7",
       "format": "tar.gz",
       "path": "bd",
       "providers": [
         {
-          "url": "https://github.com/gastownhall/beads/releases/download/v1.3.2/beads_1.3.2_linux_amd64.tar.gz"
+          "url": "https://github.com/gastownhall/beads/releases/download/v1.4.0/beads_1.4.0_linux_amd64.tar.gz"
         },
         {
           "type": "github-release",
-          "repo": "https://github.com/steveyegge/beads",
-          "tag": "v1.3.2",
-          "name": "beads_1.3.2_linux_amd64.tar.gz"
+          "repo": "https://github.com/gastownhall/beads",
+          "tag": "v1.4.0",
+          "name": "beads_1.4.0_linux_amd64.tar.gz"
         }
       ]
     }

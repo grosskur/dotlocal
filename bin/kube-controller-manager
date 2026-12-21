@@ -4,24 +4,24 @@
   "name": "kube-controller-manager",
   "platforms": {
     "linux-x86_64": {
-      "size": 79446178,
+      "size": 81514656,
       "hash": "blake3",
-      "digest": "a9d8f119ce5442de01f943287ae719c3aef6bc7fa2825001ae72459657bdbcc4",
+      "digest": "c325b11e36e681d7594ca10e9d3137c5dd49d1cae317deac0300cb37cc87f958",
       "path": "kube-controller-manager",
       "providers": [
         {
-          "url": "https://dl.k8s.io/v1.37.2/bin/linux/amd64/kube-controller-manager"
+          "url": "https://dl.k8s.io/v1.38.0/bin/linux/amd64/kube-controller-manager"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 73597090,
+      "size": 74973344,
       "hash": "blake3",
-      "digest": "f99d402ecc79812c74bab0ab0821201b51a1e604a71fe5e26cfffd0af2fd19c0",
+      "digest": "1db12fb94f3b7a3a5b0715cc279a51453d8fb77aec36448e0fa2e3cad53159d1",
       "path": "kube-controller-manager",
       "providers": [
         {
-          "url": "https://dl.k8s.io/v1.37.2/bin/linux/arm64/kube-controller-manager"
+          "url": "https://dl.k8s.io/v1.38.0/bin/linux/arm64/kube-controller-manager"
         }
       ]
     }

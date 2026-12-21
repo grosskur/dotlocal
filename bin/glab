@@ -4,38 +4,38 @@
   "name": "glab",
   "platforms": {
     "macos-aarch64": {
-      "size": 17154224,
+      "size": 20609282,
       "hash": "blake3",
-      "digest": "975314b18fab37f07d252d55a041807bcdb182390d6548057359e03a444889bc",
+      "digest": "b939ba5697b98aa8f83eabaa1bbd7df05b325551d2c555264fe7a1ae0ad58c32",
       "format": "tar.gz",
       "path": "bin/glab",
       "providers": [
         {
-          "url": "https://gitlab.com/gitlab-org/cli/-/releases/v1.126.0/downloads/glab_1.126.0_darwin_arm64.tar.gz"
+          "url": "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_darwin_arm64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 16554886,
+      "size": 19845501,
       "hash": "blake3",
-      "digest": "b9179ecd75f227901c31ea1a0165bc7081561ff632c76a46757249d7788e940e",
+      "digest": "6d543a44bdf57a77fa0e4b3a0f36c3673682cc248e75c4b03f4c2f6ddd58f857",
       "format": "tar.gz",
       "path": "bin/glab",
       "providers": [
         {
-          "url": "https://gitlab.com/gitlab-org/cli/-/releases/v1.126.0/downloads/glab_1.126.0_linux_arm64.tar.gz"
+          "url": "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 18118872,
+      "size": 21710841,
       "hash": "blake3",
-      "digest": "1513375ca7ea483083bee1c8b7d3ce9ba1a59dbe159731c6fec2eeb6c8981d08",
+      "digest": "eb05984ddea70ed3957b95292248209212579b87885ab5133af23f401aab6747",
       "format": "tar.gz",
       "path": "bin/glab",
       "providers": [
         {
-          "url": "https://gitlab.com/gitlab-org/cli/-/releases/v1.126.0/downloads/glab_1.126.0_linux_amd64.tar.gz"
+          "url": "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_linux_amd64.tar.gz"
         }
       ]
     }

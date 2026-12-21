@@ -4,35 +4,35 @@
   "name": "yq",
   "platforms": {
     "macos-aarch64": {
-      "size": 13414050,
+      "size": 14653778,
       "hash": "blake3",
-      "digest": "18052c92f0c13f4d281bee7e147a4e32668ed408518c60c07e54365fdcbb06c5",
+      "digest": "02726dc1651fdf1d1330edaf67b986bcfe2b4c535968a22d78985add0e8091d0",
       "path": "yq_darwin_arm64",
       "providers": [
         {
-          "url": "https://github.com/mikefarah/yq/releases/download/v4.54.1/yq_darwin_arm64"
+          "url": "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_darwin_arm64"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 13172896,
+      "size": 14352544,
       "hash": "blake3",
-      "digest": "3f81ef993c3ffd609c6b64563e2ac74ff42e340f4ee9fd764209c23f78a0a414",
+      "digest": "e6e790ce19277ea5f829ab4910965b1c79d2fff89ae73ded2ee225bf0b5f22b9",
       "path": "yq_linux_arm64",
       "providers": [
         {
-          "url": "https://github.com/mikefarah/yq/releases/download/v4.54.1/yq_linux_arm64"
+          "url": "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_arm64"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 14168224,
+      "size": 15515808,
       "hash": "blake3",
-      "digest": "dd7cceb9432b0eeac1cd217a2ee723f6070b895289d29861265a5dd915fd56ba",
+      "digest": "adb108903bb8bbf1abb2e4ff540da797001d4d866dbb04dbcc1110a16b95f96a",
       "path": "yq_linux_amd64",
       "providers": [
         {
-          "url": "https://github.com/mikefarah/yq/releases/download/v4.54.1/yq_linux_amd64"
+          "url": "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_amd64"
         }
       ]
     }

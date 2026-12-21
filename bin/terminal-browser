@@ -4,55 +4,55 @@
   "name": "terminal-browser",
   "platforms": {
     "macos-aarch64": {
-      "size": 136063815,
+      "size": 136774561,
       "hash": "blake3",
-      "digest": "a1bb51f0167a339cd2a8c9ba25f170dd5807155a97899f66c6bc0948bcf7d7d6",
+      "digest": "6e6fbc2b24d2ff4b7891aec4dc8044ba670f1f8c89807953463f7828db6d6168",
       "format": "tar.gz",
       "path": "terminal-browser/bin/terminal-browser",
       "providers": [
         {
-          "url": "https://github.com/zenbu-labs/terminal-browser/releases/download/v0.16.3/terminal-browser-darwin-arm64.tar.gz"
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/download/v0.19.0/terminal-browser-darwin-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/zenbu-labs/terminal-browser",
-          "tag": "v0.16.3",
+          "tag": "v0.19.0",
           "name": "terminal-browser-darwin-arm64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 142397812,
+      "size": 144463895,
       "hash": "blake3",
-      "digest": "0b7db62dda0327a753e4ebea45f9bc3d8e404e60b8c9277f2e26dbf4fd8285f0",
+      "digest": "d015a8e62ac8c23679d90668e282ec06a6b0bd83c1def45726e7c2986a2a1683",
       "format": "tar.gz",
       "path": "terminal-browser/bin/terminal-browser",
       "providers": [
         {
-          "url": "https://github.com/zenbu-labs/terminal-browser/releases/download/v0.16.3/terminal-browser-linux-arm64.tar.gz"
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/download/v0.19.0/terminal-browser-linux-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/zenbu-labs/terminal-browser",
-          "tag": "v0.16.3",
+          "tag": "v0.19.0",
           "name": "terminal-browser-linux-arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 141139788,
+      "size": 143362185,
       "hash": "blake3",
-      "digest": "f9c57c1a01babfd95f775cf734c79a3705850022df6b4f978b6b93bfe7688f87",
+      "digest": "bb255e4d0c3e14de9897961ad2c55ef35e58c41ebaaa972b4a0d30651a0e9900",
       "format": "tar.gz",
       "path": "terminal-browser/bin/terminal-browser",
       "providers": [
         {
-          "url": "https://github.com/zenbu-labs/terminal-browser/releases/download/v0.16.3/terminal-browser-linux-x64.tar.gz"
+          "url": "https://github.com/zenbu-labs/terminal-browser/releases/download/v0.19.0/terminal-browser-linux-x64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/zenbu-labs/terminal-browser",
-          "tag": "v0.16.3",
+          "tag": "v0.19.0",
           "name": "terminal-browser-linux-x64.tar.gz"
         }
       ]

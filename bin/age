@@ -4,74 +4,74 @@
   "name": "age",
   "platforms": {
     "macos-aarch64": {
-      "size": 18106798,
+      "size": 18128277,
       "hash": "blake3",
-      "digest": "ccb5b4e83bf4ef7ac6f0909b8a6bde008b8f2f865572acbc7205e618e7229813",
+      "digest": "d0bbbd0512f788ce899354f1cbae740fc33a7ffae5746c3fa3b725d66b11f7de",
       "format": "tar.gz",
       "path": "age/age",
       "providers": [
         {
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-darwin-arm64.tar.gz"
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/FiloSottile/age",
-          "tag": "v1.3.2",
-          "name": "age-v1.3.2-darwin-arm64.tar.gz"
+          "tag": "v1.4.0",
+          "name": "age-v1.4.0-darwin-arm64.tar.gz"
         }
       ]
     },
     "macos-x86_64": {
-      "size": 19376787,
+      "size": 19402088,
       "hash": "blake3",
-      "digest": "d88e1483e811afc8c56079f11e2b6b39f23e21041dd1613d711a2001cc700764",
+      "digest": "958796d2d19ae02deea9d6a03fa5b2bd06a03b676949d72bbe3fdd851d18dcde",
       "format": "tar.gz",
       "path": "age/age",
       "providers": [
         {
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-darwin-amd64.tar.gz"
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/FiloSottile/age",
-          "tag": "v1.3.2",
-          "name": "age-v1.3.2-darwin-amd64.tar.gz"
+          "tag": "v1.4.0",
+          "name": "age-v1.4.0-darwin-amd64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 17771923,
+      "size": 17791351,
       "hash": "blake3",
-      "digest": "842df011003d958ab7ee045c8124d4d711eed3b88820bda4c95e1db2dfd89795",
+      "digest": "daa80f1ba9b0420ca87bb1489ae069e441c0034f1dea4a32b2370065da3240b6",
       "format": "tar.gz",
       "path": "age/age",
       "providers": [
         {
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-arm64.tar.gz"
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/FiloSottile/age",
-          "tag": "v1.3.2",
-          "name": "age-v1.3.2-linux-arm64.tar.gz"
+          "tag": "v1.4.0",
+          "name": "age-v1.4.0-linux-arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 19405817,
+      "size": 19429511,
       "hash": "blake3",
-      "digest": "c823fc14e0c64b2f3358945fe7b61e4bef0805f45b83dee7f2e2995fccb55c62",
+      "digest": "b0941e0f8d34044d61762c74ca417ae0c5a125d09c916ae6cd1c345628289cbc",
       "format": "tar.gz",
       "path": "age/age",
       "providers": [
         {
-          "url": "https://github.com/FiloSottile/age/releases/download/v1.3.2/age-v1.3.2-linux-amd64.tar.gz"
+          "url": "https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/FiloSottile/age",
-          "tag": "v1.3.2",
-          "name": "age-v1.3.2-linux-amd64.tar.gz"
+          "tag": "v1.4.0",
+          "name": "age-v1.4.0-linux-amd64.tar.gz"
         }
       ]
     }

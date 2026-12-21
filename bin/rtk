@@ -4,91 +4,91 @@
   "name": "rtk",
   "platforms": {
     "macos-aarch64": {
-      "size": 5929243,
+      "size": 6441835,
       "hash": "blake3",
-      "digest": "a0934f78b830a25929430e6064a0c1c7aa866db5fc13a494800fa8d17f0715bb",
+      "digest": "e8b881e05c8934457ff029fc32b0aabe0c28b573043ec83812b011511ae8b48f",
       "format": "tar.gz",
       "path": "rtk",
       "providers": [
         {
-          "url": "https://github.com/rtk-ai/rtk/releases/download/v1.1.0/rtk-aarch64-apple-darwin.tar.gz"
+          "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-aarch64-apple-darwin.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/rtk-ai/rtk",
-          "tag": "v1.1.0",
+          "tag": "v1.4.0",
           "name": "rtk-aarch64-apple-darwin.tar.gz"
         }
       ]
     },
     "macos-x86_64": {
-      "size": 6447453,
+      "size": 6988623,
       "hash": "blake3",
-      "digest": "0d5e1644a06e34009443b8efe978522f4f5516709c68a53d87b15a3c24a6f6f1",
+      "digest": "78e7b6e22bfe0260c1a3c4982e12a6e93731b59bbedda4158e52863c25870fb3",
       "format": "tar.gz",
       "path": "rtk",
       "providers": [
         {
-          "url": "https://github.com/rtk-ai/rtk/releases/download/v1.1.0/rtk-x86_64-apple-darwin.tar.gz"
+          "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-x86_64-apple-darwin.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/rtk-ai/rtk",
-          "tag": "v1.1.0",
+          "tag": "v1.4.0",
           "name": "rtk-x86_64-apple-darwin.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 6229830,
+      "size": 6762688,
       "hash": "blake3",
-      "digest": "bf9e39c37e69f8d4e8f4fcc58bddb5de5786c9f09ef2c71a756da319afdba6bf",
+      "digest": "f6e24adddc7e81ec5dcf638269d77fa87c7fe771597e823312e3b245abffae5e",
       "format": "tar.gz",
       "path": "rtk",
       "providers": [
         {
-          "url": "https://github.com/rtk-ai/rtk/releases/download/v1.1.0/rtk-aarch64-unknown-linux-gnu.tar.gz"
+          "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-aarch64-unknown-linux-gnu.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/rtk-ai/rtk",
-          "tag": "v1.1.0",
+          "tag": "v1.4.0",
           "name": "rtk-aarch64-unknown-linux-gnu.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 6844596,
+      "size": 7622285,
       "hash": "blake3",
-      "digest": "122e77e23305b9c3e89f80e308f41c1c515bd8f72ded905bf7df6beee26348ac",
+      "digest": "b3f504c5d0bc555af68d7232a0a323a00e35a5b2566877d7f398b0983700cbe5",
       "format": "tar.gz",
       "path": "rtk",
       "providers": [
         {
-          "url": "https://github.com/rtk-ai/rtk/releases/download/v1.1.0/rtk-x86_64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-x86_64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/rtk-ai/rtk",
-          "tag": "v1.1.0",
+          "tag": "v1.4.0",
           "name": "rtk-x86_64-unknown-linux-musl.tar.gz"
         }
       ]
     },
     "windows-x86_64": {
-      "size": 6801526,
+      "size": 7400178,
       "hash": "blake3",
-      "digest": "1384e974a62bcb8546e24f0117c18675846e2e540c23c85981451f4cafed89a5",
+      "digest": "946fc675372f183c7fbe7efb9c66424a185d2b56b3409b13d7a4005a09258d87",
       "format": "zip",
       "path": "rtk.exe",
       "providers": [
         {
-          "url": "https://github.com/rtk-ai/rtk/releases/download/v1.1.0/rtk-x86_64-pc-windows-msvc.zip"
+          "url": "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-x86_64-pc-windows-msvc.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/rtk-ai/rtk",
-          "tag": "v1.1.0",
+          "tag": "v1.4.0",
           "name": "rtk-x86_64-pc-windows-msvc.zip"
         }
       ]

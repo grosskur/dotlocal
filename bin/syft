@@ -4,74 +4,74 @@
   "name": "syft",
   "platforms": {
     "macos-aarch64": {
-      "size": 28090287,
+      "size": 28497959,
       "hash": "blake3",
-      "digest": "3baab83a017950bd7515f3c1db93d1c575bc7c50d461fc2fbe50f52068316eff",
+      "digest": "42b49af99378dbcbbeb08e20ba1cfbf204033f8cd92a220e445cf81ca7e33254",
       "format": "tar.gz",
       "path": "syft",
       "providers": [
         {
-          "url": "https://github.com/anchore/syft/releases/download/v1.55.0/syft_1.55.0_darwin_arm64.tar.gz"
+          "url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/anchore/syft",
-          "tag": "v1.55.0",
-          "name": "syft_1.55.0_darwin_arm64.tar.gz"
+          "tag": "v1.58.0",
+          "name": "syft_1.58.0_darwin_arm64.tar.gz"
         }
       ]
     },
     "macos-x86_64": {
-      "size": 30658726,
+      "size": 31266177,
       "hash": "blake3",
-      "digest": "f7e84c5dfd0e191d74b5815b82d6a275383e5ca8f44b1f59d9ecd306df685923",
+      "digest": "2225f9d4d0d2d839a8a83f68ea7d88ef61375eb08fb6f3478519c80d3691e9c9",
       "format": "tar.gz",
       "path": "syft",
       "providers": [
         {
-          "url": "https://github.com/anchore/syft/releases/download/v1.55.0/syft_1.55.0_darwin_amd64.tar.gz"
+          "url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/anchore/syft",
-          "tag": "v1.55.0",
-          "name": "syft_1.55.0_darwin_amd64.tar.gz"
+          "tag": "v1.58.0",
+          "name": "syft_1.58.0_darwin_amd64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 28485268,
+      "size": 28895079,
       "hash": "blake3",
-      "digest": "ed041107f1bce12c2403cd1e2088eeea7f2e69801e2273b5dde72f4b4c42f959",
+      "digest": "93435e37c958133c74954d12e3cc6541c1b1d986a78c25517cb77335e853171e",
       "format": "tar.gz",
       "path": "syft",
       "providers": [
         {
-          "url": "https://github.com/anchore/syft/releases/download/v1.55.0/syft_1.55.0_linux_arm64.tar.gz"
+          "url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/anchore/syft",
-          "tag": "v1.55.0",
-          "name": "syft_1.55.0_linux_arm64.tar.gz"
+          "tag": "v1.58.0",
+          "name": "syft_1.58.0_linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 31198534,
+      "size": 31785991,
       "hash": "blake3",
-      "digest": "573e603cb586ab284bf619c212839eb5b02a97911473990efaa2ebbdd107a268",
+      "digest": "d2cd2e4af193cb93fae57727653ed52fb9fb04fdfe1c62a0babab0a5aae82a6c",
       "format": "tar.gz",
       "path": "syft",
       "providers": [
         {
-          "url": "https://github.com/anchore/syft/releases/download/v1.55.0/syft_1.55.0_linux_amd64.tar.gz"
+          "url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/anchore/syft",
-          "tag": "v1.55.0",
-          "name": "syft_1.55.0_linux_amd64.tar.gz"
+          "tag": "v1.58.0",
+          "name": "syft_1.58.0_linux_amd64.tar.gz"
         }
       ]
     }

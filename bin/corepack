@@ -4,38 +4,38 @@
   "name": "corepack",
   "platforms": {
     "macos-aarch64": {
-      "size": 127543,
+      "size": 115242,
       "hash": "blake3",
-      "digest": "72785a20fc7fbbef0d14832bd478fac7197bf217c3bb55277a12389cfcc66b6e",
+      "digest": "81b8cebec53df8b08b7dc2d7dd186c35ce432efb1ff4ee9fbb1ac19fe82f6acb",
       "format": "tar.gz",
       "path": "package/dist/corepack.js",
       "providers": [
         {
-          "url": "https://registry.npmjs.org/corepack/-/corepack-0.36.0.tgz"
+          "url": "https://registry.npmjs.org/corepack/-/corepack-0.37.0.tgz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 127543,
+      "size": 115242,
       "hash": "blake3",
-      "digest": "72785a20fc7fbbef0d14832bd478fac7197bf217c3bb55277a12389cfcc66b6e",
+      "digest": "81b8cebec53df8b08b7dc2d7dd186c35ce432efb1ff4ee9fbb1ac19fe82f6acb",
       "format": "tar.gz",
       "path": "package/dist/corepack.js",
       "providers": [
         {
-          "url": "https://registry.npmjs.org/corepack/-/corepack-0.36.0.tgz"
+          "url": "https://registry.npmjs.org/corepack/-/corepack-0.37.0.tgz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 127543,
+      "size": 115242,
       "hash": "blake3",
-      "digest": "72785a20fc7fbbef0d14832bd478fac7197bf217c3bb55277a12389cfcc66b6e",
+      "digest": "81b8cebec53df8b08b7dc2d7dd186c35ce432efb1ff4ee9fbb1ac19fe82f6acb",
       "format": "tar.gz",
       "path": "package/dist/corepack.js",
       "providers": [
         {
-          "url": "https://registry.npmjs.org/corepack/-/corepack-0.36.0.tgz"
+          "url": "https://registry.npmjs.org/corepack/-/corepack-0.37.0.tgz"
         }
       ]
     }

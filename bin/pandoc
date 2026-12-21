@@ -4,56 +4,56 @@
   "name": "pandoc",
   "platforms": {
     "linux-x86_64": {
-      "size": 36101020,
+      "size": 38867415,
       "hash": "blake3",
-      "digest": "aff967fc6de7f1e0a58432724284d757246a7932928eda090f004ff2706bcad8",
+      "digest": "bdb73466c5b1f7414fc3eb0088333264cfb5ee476f4d25030ef0e5b22b3e70fc",
       "format": "tar.gz",
-      "path": "pandoc-3.13/bin/pandoc",
+      "path": "pandoc-3.15/bin/pandoc",
       "providers": [
         {
-          "url": "https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-linux-amd64.tar.gz"
+          "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/jgm/pandoc",
-          "tag": "3.13",
-          "name": "pandoc-3.13-linux-amd64.tar.gz"
+          "tag": "3.15",
+          "name": "pandoc-3.15-linux-amd64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 38662042,
+      "size": 41672664,
       "hash": "blake3",
-      "digest": "2023291fa209b289d20dfeb363ad537d2bf5281fe123e81b0c925f552ab15857",
+      "digest": "f6461c66b1cd1c229d896ac1f3143834538346fc90d07e0dd5dfb8013f4b4c6f",
       "format": "tar.gz",
-      "path": "pandoc-3.13/bin/pandoc",
+      "path": "pandoc-3.15/bin/pandoc",
       "providers": [
         {
-          "url": "https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-linux-arm64.tar.gz"
+          "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/jgm/pandoc",
-          "tag": "3.13",
-          "name": "pandoc-3.13-linux-arm64.tar.gz"
+          "tag": "3.15",
+          "name": "pandoc-3.15-linux-arm64.tar.gz"
         }
       ]
     },
     "macos-aarch64": {
-      "size": 43148194,
+      "size": 46507246,
       "hash": "blake3",
-      "digest": "8937bb12457f899cd4dcfb5e1d89663aeaf5f79808e99ae2ba67fd4735622c51",
+      "digest": "413a57f1afe83a0a1e51f94500f2f4cc84710bf4ff4383bd469b831fe0db22ff",
       "format": "zip",
-      "path": "pandoc-3.13-arm64/bin/pandoc",
+      "path": "pandoc-3.15-arm64/bin/pandoc",
       "providers": [
         {
-          "url": "https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-arm64-macOS.zip"
+          "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-arm64-macOS.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/jgm/pandoc",
-          "tag": "3.13",
-          "name": "pandoc-3.13-arm64-macOS.zip"
+          "tag": "3.15",
+          "name": "pandoc-3.15-arm64-macOS.zip"
         }
       ]
     }

@@ -4,35 +4,35 @@
   "name": "cloud-hypervisor",
   "platforms": {
     "linux-aarch64": {
-      "size": 5824616,
+      "size": 6054008,
       "hash": "blake3",
-      "digest": "6883858817ce0061b48c9d983f1d53e48efe7da2de79e705166e9516473d12e9",
+      "digest": "de866ef8d34fb5e2f52ae3468f10cb3951ec34c56bc0acc525e90d01df1961dd",
       "path": "cloud-hypervisor",
       "providers": [
         {
-          "url": "https://github.com/cloud-hypervisor/cloud-hypervisor/releases/download/v54.0/cloud-hypervisor-static-aarch64"
+          "url": "https://github.com/cloud-hypervisor/cloud-hypervisor/releases/download/v55.0/cloud-hypervisor-static-aarch64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloud-hypervisor/cloud-hypervisor",
-          "tag": "v54.0",
+          "tag": "v55.0",
           "name": "cloud-hypervisor-static-aarch64"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 7365360,
+      "size": 7709448,
       "hash": "blake3",
-      "digest": "a34e3ebdc3b2eeb76f29a66684349516833a65d522a3aa897be485993c4f5bfc",
+      "digest": "0a07f08cb77fdd0d39b9e2a13ffe7f9a02862e99e5b92f89e24f66848c611452",
       "path": "cloud-hypervisor",
       "providers": [
         {
-          "url": "https://github.com/cloud-hypervisor/cloud-hypervisor/releases/download/v54.0/cloud-hypervisor-static"
+          "url": "https://github.com/cloud-hypervisor/cloud-hypervisor/releases/download/v55.0/cloud-hypervisor-static"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloud-hypervisor/cloud-hypervisor",
-          "tag": "v54.0",
+          "tag": "v55.0",
           "name": "cloud-hypervisor-static"
         }
       ]

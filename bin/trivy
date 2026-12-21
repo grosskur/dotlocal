@@ -4,74 +4,74 @@
   "name": "trivy",
   "platforms": {
     "macos-aarch64": {
-      "size": 49857297,
+      "size": 50112717,
       "hash": "blake3",
-      "digest": "4f8a879a84f476c0265f46af96413a43d39d587d6ed018b25ec10bcd81485979",
+      "digest": "6bac9f24b57adf5dcfd96078a67358fb195be13f34416c9d8dc7824a68632f39",
       "format": "tar.gz",
       "path": "trivy",
       "providers": [
         {
-          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.1/trivy_0.76.1_macOS-ARM64.tar.gz"
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_macOS-ARM64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/aquasecurity/trivy",
-          "tag": "v0.76.1",
-          "name": "trivy_0.76.1_macOS-ARM64.tar.gz"
+          "tag": "v0.77.0",
+          "name": "trivy_0.77.0_macOS-ARM64.tar.gz"
         }
       ]
     },
     "macos-x86_64": {
-      "size": 53775701,
+      "size": 54173535,
       "hash": "blake3",
-      "digest": "48c33ca985b488a9ad58414909f9f078ef69fae7a7bbc7898c6e56c6a7b8d26f",
+      "digest": "25d3891c2b5f0e55755ea33d93a45079630bbd77c1b0ab2d8b80d12e04e5ac62",
       "format": "tar.gz",
       "path": "trivy",
       "providers": [
         {
-          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.1/trivy_0.76.1_macOS-64bit.tar.gz"
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_macOS-64bit.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/aquasecurity/trivy",
-          "tag": "v0.76.1",
-          "name": "trivy_0.76.1_macOS-64bit.tar.gz"
+          "tag": "v0.77.0",
+          "name": "trivy_0.77.0_macOS-64bit.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 47434511,
+      "size": 47708446,
       "hash": "blake3",
-      "digest": "dbe5e11fc8b454851980504b7a0cfe3e23dc2fc81d2af16773ae0dc65a377886",
+      "digest": "a455ea41dcfc4a043dd8512da458122c9702fd1ba07553a1ff40de1618be42e6",
       "format": "tar.gz",
       "path": "trivy",
       "providers": [
         {
-          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.1/trivy_0.76.1_Linux-ARM64.tar.gz"
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-ARM64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/aquasecurity/trivy",
-          "tag": "v0.76.1",
-          "name": "trivy_0.76.1_Linux-ARM64.tar.gz"
+          "tag": "v0.77.0",
+          "name": "trivy_0.77.0_Linux-ARM64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 52676794,
+      "size": 53080331,
       "hash": "blake3",
-      "digest": "3069f0d0a34032577824f6bac38e3e20f9ddcbd8469bc8f0d395b24ff94800cc",
+      "digest": "945cdb3e204a0b70eb0e8cc05345d523268e49aeff838fbd00db121bb9924247",
       "format": "tar.gz",
       "path": "trivy",
       "providers": [
         {
-          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.76.1/trivy_0.76.1_Linux-64bit.tar.gz"
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-64bit.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/aquasecurity/trivy",
-          "tag": "v0.76.1",
-          "name": "trivy_0.76.1_Linux-64bit.tar.gz"
+          "tag": "v0.77.0",
+          "name": "trivy_0.77.0_Linux-64bit.tar.gz"
         }
       ]
     }

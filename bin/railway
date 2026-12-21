@@ -4,56 +4,56 @@
   "name": "railway",
   "platforms": {
     "macos-aarch64": {
-      "size": 7657421,
+      "size": 10198588,
       "hash": "blake3",
-      "digest": "3551988ca3585a3242107c1d292355023aa677a1e0c87422e693799686a47cf2",
+      "digest": "2f3acfe45654efab6d5b7c31602fd78e76c04fd3dc42003df47fd68cb4b1021f",
       "format": "tar.gz",
       "path": "railway",
       "providers": [
         {
-          "url": "https://github.com/railwayapp/cli/releases/download/v5.71.0/railway-v5.71.0-aarch64-apple-darwin.tar.gz"
+          "url": "https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-aarch64-apple-darwin.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/railwayapp/cli",
-          "tag": "v5.71.0",
-          "name": "railway-v5.71.0-aarch64-apple-darwin.tar.gz"
+          "tag": "v5.91.2",
+          "name": "railway-v5.91.2-aarch64-apple-darwin.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 10391203,
+      "size": 13775709,
       "hash": "blake3",
-      "digest": "d71f68d3c7b9816c2794dacdaf058ec44ca3b885ae104a1f6f60c2ed4d5a103b",
+      "digest": "759d8af1cf478dfd4d9e5fda8e4f5659b94c1a414db093c742bcd91e8a426ee3",
       "format": "tar.gz",
       "path": "railway",
       "providers": [
         {
-          "url": "https://github.com/railwayapp/cli/releases/download/v5.71.0/railway-v5.71.0-aarch64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-aarch64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/railwayapp/cli",
-          "tag": "v5.71.0",
-          "name": "railway-v5.71.0-aarch64-unknown-linux-musl.tar.gz"
+          "tag": "v5.91.2",
+          "name": "railway-v5.91.2-aarch64-unknown-linux-musl.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 9245637,
+      "size": 12297313,
       "hash": "blake3",
-      "digest": "e80e37cb60346d76cbe09993e00f4f32be1d0771be154278c3b6ec59babc0e55",
+      "digest": "e13fe59ca4703a2c174f3973a874263235ea46e6a8cd5d5a67c31a64b2527814",
       "format": "tar.gz",
       "path": "railway",
       "providers": [
         {
-          "url": "https://github.com/railwayapp/cli/releases/download/v5.71.0/railway-v5.71.0-x86_64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/railwayapp/cli/releases/download/v5.91.2/railway-v5.91.2-x86_64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/railwayapp/cli",
-          "tag": "v5.71.0",
-          "name": "railway-v5.71.0-x86_64-unknown-linux-musl.tar.gz"
+          "tag": "v5.91.2",
+          "name": "railway-v5.91.2-x86_64-unknown-linux-musl.tar.gz"
         }
       ]
     }

@@ -4,56 +4,56 @@
   "name": "glow",
   "platforms": {
     "macos-aarch64": {
-      "size": 6466187,
+      "size": 7571345,
       "hash": "blake3",
-      "digest": "e50c67c138ad6943fd4745e150702c60cd40493107727a22ac808185c6c4bca3",
+      "digest": "77d9a89bb62f319510b68d730c1f29a0195cc4ad2600c1ea9e8de005ad659cec",
       "format": "tar.gz",
-      "path": "glow_3.0.0_Darwin_arm64/glow",
+      "path": "glow_3.1.0_Darwin_arm64/glow",
       "providers": [
         {
-          "url": "https://github.com/charmbracelet/glow/releases/download/v3.0.0/glow_3.0.0_Darwin_arm64.tar.gz"
+          "url": "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/charmbracelet/glow",
-          "tag": "v3.0.0",
-          "name": "glow_3.0.0_Darwin_arm64.tar.gz"
+          "tag": "v3.1.0",
+          "name": "glow_3.1.0_Darwin_arm64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 6223975,
+      "size": 7288478,
       "hash": "blake3",
-      "digest": "9824f7e4ea7313258bf1b8e6ecfb5996ff8e9891427da73b5be907476e98e6f2",
+      "digest": "c63d44c5a1ce313dc08f213eb21e324f77a07ae2cad97bd500233d1ae2027d22",
       "format": "tar.gz",
-      "path": "glow_3.0.0_Linux_arm64/glow",
+      "path": "glow_3.1.0_Linux_arm64/glow",
       "providers": [
         {
-          "url": "https://github.com/charmbracelet/glow/releases/download/v3.0.0/glow_3.0.0_Linux_arm64.tar.gz"
+          "url": "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/charmbracelet/glow",
-          "tag": "v3.0.0",
-          "name": "glow_3.0.0_Linux_arm64.tar.gz"
+          "tag": "v3.1.0",
+          "name": "glow_3.1.0_Linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 6824849,
+      "size": 7978197,
       "hash": "blake3",
-      "digest": "31fbd3d34b61ef5abec18a20e2d5dd119ced6b26f3faa12ae5bd8d3e778dc9ba",
+      "digest": "212599ad7d307746feabf4863e4e4945378376aa11827867466381a8437308fb",
       "format": "tar.gz",
-      "path": "glow_3.0.0_Linux_x86_64/glow",
+      "path": "glow_3.1.0_Linux_x86_64/glow",
       "providers": [
         {
-          "url": "https://github.com/charmbracelet/glow/releases/download/v3.0.0/glow_3.0.0_Linux_x86_64.tar.gz"
+          "url": "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_x86_64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/charmbracelet/glow",
-          "tag": "v3.0.0",
-          "name": "glow_3.0.0_Linux_x86_64.tar.gz"
+          "tag": "v3.1.0",
+          "name": "glow_3.1.0_Linux_x86_64.tar.gz"
         }
       ]
     }

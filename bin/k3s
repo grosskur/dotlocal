@@ -6,33 +6,33 @@
     "linux-aarch64": {
       "size": 73728162,
       "hash": "blake3",
-      "digest": "7c6128d7fca53998766d9bde0a11837fc4f0b7a8f0e7f6cb875fa7e5af5e2fa6",
+      "digest": "5a02446941a34e6458fb576881635bde1c9a71849f97b15869dfc524f126fe2f",
       "path": "k3s",
       "providers": [
         {
-          "url": "https://github.com/k3s-io/k3s/releases/download/v1.37.1%2Bk3s1/k3s-arm64"
+          "url": "https://github.com/k3s-io/k3s/releases/download/v1.37.4%2Bk3s1/k3s-arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/k3s-io/k3s",
-          "tag": "v1.37.1+k3s1",
+          "tag": "v1.37.4+k3s1",
           "name": "k3s-arm64"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 81543330,
+      "size": 81477794,
       "hash": "blake3",
-      "digest": "390f5176b307ce0291ffb3b7825884d197ba450c913e89f986ac12d174584dd6",
+      "digest": "90678a1a00029c6b46368cf585b1d0ff6ce6ad9ed6d20f0f6e598e2393fc1be3",
       "path": "k3s",
       "providers": [
         {
-          "url": "https://github.com/k3s-io/k3s/releases/download/v1.37.1%2Bk3s1/k3s"
+          "url": "https://github.com/k3s-io/k3s/releases/download/v1.37.4%2Bk3s1/k3s"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/k3s-io/k3s",
-          "tag": "v1.37.1+k3s1",
+          "tag": "v1.37.4+k3s1",
           "name": "k3s"
         }
       ]

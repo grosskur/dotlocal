@@ -4,53 +4,53 @@
   "name": "cfssljson",
   "platforms": {
     "macos-x86_64": {
-      "size": 10216064,
+      "size": 10224320,
       "hash": "blake3",
-      "digest": "fa43a0b1cc4aaf24ecf22a9f91e47ca0f4197b2c0c6449d7526cdcb9ba348ae3",
-      "path": "cfssljson_1.7.1_darwin_amd64",
+      "digest": "716d4daabc88ac9f02243941d4e2b8ec7c90da41d1fdbc6d8d3f23e134ffbc27",
+      "path": "cfssljson_1.7.2_darwin_amd64",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssljson_1.7.1_darwin_amd64"
+          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_darwin_amd64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cfssl",
-          "tag": "v1.7.1",
-          "name": "cfssljson_1.7.1_darwin_amd64"
+          "tag": "v1.7.2",
+          "name": "cfssljson_1.7.2_darwin_amd64"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 10150048,
+      "size": 10158240,
       "hash": "blake3",
-      "digest": "37a348684a76bf64ff723c681b51cb3da3e0270d09244e8ff7dd9d67f1625f5a",
-      "path": "cfssljson_1.7.1_linux_amd64",
+      "digest": "e3af17c019fca88714b74b4bf5851e6bdeb84a188e25f79e9f74e11a682a1216",
+      "path": "cfssljson_1.7.2_linux_amd64",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssljson_1.7.1_linux_amd64"
+          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_linux_amd64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cfssl",
-          "tag": "v1.7.1",
-          "name": "cfssljson_1.7.1_linux_amd64"
+          "tag": "v1.7.2",
+          "name": "cfssljson_1.7.2_linux_amd64"
         }
       ]
     },
     "linux-aarch64": {
       "size": 9568416,
       "hash": "blake3",
-      "digest": "effa33179fc6db3ef6252d861d3dd3264561f05b55c8e3da939fc4d1aa5c99cd",
-      "path": "cfssljson_1.7.1_linux_arm64",
+      "digest": "615f63a3faf67962ab9837808832059f359d69e6c0a2dbb5c85a642aea98a642",
+      "path": "cfssljson_1.7.2_linux_arm64",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssljson_1.7.1_linux_arm64"
+          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_linux_arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cfssl",
-          "tag": "v1.7.1",
-          "name": "cfssljson_1.7.1_linux_arm64"
+          "tag": "v1.7.2",
+          "name": "cfssljson_1.7.2_linux_arm64"
         }
       ]
     }

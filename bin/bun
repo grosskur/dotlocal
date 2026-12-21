@@ -4,55 +4,55 @@
   "name": "bun",
   "platforms": {
     "macos-aarch64": {
-      "size": 40323673,
+      "size": 67869248,
       "hash": "blake3",
-      "digest": "3685bef04b722fd9c74e38044fde12f8279e23e56bde7a959cb69dd423f1506c",
+      "digest": "b80ac23b20291aeae3729f9767ec6c91bee6da2fa5f95d09628f79a5bae55b86",
       "format": "zip",
       "path": "bun-darwin-aarch64/bun",
       "providers": [
         {
-          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-darwin-aarch64.zip"
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-aarch64.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/oven-sh/bun",
-          "tag": "bun-v1.4.4",
+          "tag": "bun-v1.5.0",
           "name": "bun-darwin-aarch64.zip"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 51644673,
+      "size": 76281633,
       "hash": "blake3",
-      "digest": "3e5ba260dc7dbf9ece087f7a870a4857ec90408e259dca1fdeb0cb98f2b4d544",
+      "digest": "76c8b5a258cf55ff7d2cf8ae2071384a91c198c927f9dd9dcc0ec71c78d0d5f7",
       "format": "zip",
       "path": "bun-linux-aarch64/bun",
       "providers": [
         {
-          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-linux-aarch64.zip"
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-aarch64.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/oven-sh/bun",
-          "tag": "bun-v1.4.4",
+          "tag": "bun-v1.5.0",
           "name": "bun-linux-aarch64.zip"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 51794595,
+      "size": 79855488,
       "hash": "blake3",
-      "digest": "0f0f1793431284a96bf50258f79f4c51f7f8c5f352ee796b024171b37b289ba8",
+      "digest": "a2c02bceeb164efd50554a8c18150e50af651f3a7fb9b7a1bcdadc86e07ea8bc",
       "format": "zip",
       "path": "bun-linux-x64/bun",
       "providers": [
         {
-          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-linux-x64.zip"
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-linux-x64.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/oven-sh/bun",
-          "tag": "bun-v1.4.4",
+          "tag": "bun-v1.5.0",
           "name": "bun-linux-x64.zip"
         }
       ]

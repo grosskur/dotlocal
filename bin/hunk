@@ -4,55 +4,55 @@
   "name": "hunk",
   "platforms": {
     "macos-aarch64": {
-      "size": 47819312,
+      "size": 49806538,
       "hash": "blake3",
-      "digest": "6da5f79056eb75050303cc1fa8ad79203449303552bd834b54c06f17b74e530d",
+      "digest": "8e0636f05f55afc7f9b252280251f61caf459a8859b358f99b551978e4311968",
       "format": "tar.gz",
       "path": "hunkdiff-darwin-arm64/hunk",
       "providers": [
         {
-          "url": "https://github.com/modem-dev/hunk/releases/download/v0.24.1/hunkdiff-darwin-arm64.tar.gz"
+          "url": "https://github.com/modem-dev/hunk/releases/download/v0.26.0/hunkdiff-darwin-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/modem-dev/hunk",
-          "tag": "v0.24.1",
+          "tag": "v0.26.0",
           "name": "hunkdiff-darwin-arm64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 70707103,
+      "size": 72676289,
       "hash": "blake3",
-      "digest": "c46c36424e48473028da97f4bea4bcbab6a23fb66413c4c4675ef3bb54ce76bf",
+      "digest": "79f77db8ec10662e034f81a311d44a282933f69d7f3149e55ebd5bbec9e9ec49",
       "format": "tar.gz",
       "path": "hunkdiff-linux-arm64/hunk",
       "providers": [
         {
-          "url": "https://github.com/modem-dev/hunk/releases/download/v0.24.1/hunkdiff-linux-arm64.tar.gz"
+          "url": "https://github.com/modem-dev/hunk/releases/download/v0.26.0/hunkdiff-linux-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/modem-dev/hunk",
-          "tag": "v0.24.1",
+          "tag": "v0.26.0",
           "name": "hunkdiff-linux-arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 71396538,
+      "size": 73369125,
       "hash": "blake3",
-      "digest": "c679ae1a3bc9e611b68ca7aa400db64aa886e625f2af73a6e002812ee517e462",
+      "digest": "6dfd43edab50fd1ef8f7911f2ec82d5778d2f39e6267927f1bcad2fa4edabce8",
       "format": "tar.gz",
       "path": "hunkdiff-linux-x64/hunk",
       "providers": [
         {
-          "url": "https://github.com/modem-dev/hunk/releases/download/v0.24.1/hunkdiff-linux-x64.tar.gz"
+          "url": "https://github.com/modem-dev/hunk/releases/download/v0.26.0/hunkdiff-linux-x64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/modem-dev/hunk",
-          "tag": "v0.24.1",
+          "tag": "v0.26.0",
           "name": "hunkdiff-linux-x64.tar.gz"
         }
       ]

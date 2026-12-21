@@ -4,55 +4,55 @@
   "name": "hl",
   "platforms": {
     "macos-aarch64": {
-      "size": 3011510,
+      "size": 3030548,
       "hash": "blake3",
-      "digest": "883d4af9d7429b25ecccf979735156ccd7da9001679b4396f243e0fd212de728",
+      "digest": "30dbdfb4230550f316e278faae481f43da68cfb468ca4fbc6167512134fa4f41",
       "format": "tar.gz",
       "path": "hl",
       "providers": [
         {
-          "url": "https://github.com/pamburus/hl/releases/download/v0.36.5/hl-macos-arm64.tar.gz"
+          "url": "https://github.com/pamburus/hl/releases/download/v0.36.8/hl-macos-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/pamburus/hl",
-          "tag": "v0.36.5",
+          "tag": "v0.36.8",
           "name": "hl-macos-arm64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 3332722,
+      "size": 3363496,
       "hash": "blake3",
-      "digest": "907b1348eceeccd66c024425220a085da7354dd0c2d0177ac13181775826c33d",
+      "digest": "3c3fdc8a5ad58749a8842bb935ebc98bbeb98735b38606564816a004c5f20761",
       "format": "tar.gz",
       "path": "hl",
       "providers": [
         {
-          "url": "https://github.com/pamburus/hl/releases/download/v0.36.5/hl-linux-arm64-gnu.tar.gz"
+          "url": "https://github.com/pamburus/hl/releases/download/v0.36.8/hl-linux-arm64-gnu.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/pamburus/hl",
-          "tag": "v0.36.5",
+          "tag": "v0.36.8",
           "name": "hl-linux-arm64-gnu.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 3541469,
+      "size": 3553060,
       "hash": "blake3",
-      "digest": "f41657832cead382f29525fa1717fb03e2e25b7341b174b395a7b69319ca084f",
+      "digest": "79b23599ac9fa66a190c05209ebd2fae52281fe5ea8e864afaee1ee6df94c9f3",
       "format": "tar.gz",
       "path": "hl",
       "providers": [
         {
-          "url": "https://github.com/pamburus/hl/releases/download/v0.36.5/hl-linux-x86_64-gnu.tar.gz"
+          "url": "https://github.com/pamburus/hl/releases/download/v0.36.8/hl-linux-x86_64-gnu.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/pamburus/hl",
-          "tag": "v0.36.5",
+          "tag": "v0.36.8",
           "name": "hl-linux-x86_64-gnu.tar.gz"
         }
       ]

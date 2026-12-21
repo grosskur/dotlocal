@@ -4,24 +4,24 @@
   "name": "kube-apiserver",
   "platforms": {
     "linux-x86_64": {
-      "size": 95891618,
+      "size": 98672800,
       "hash": "blake3",
-      "digest": "462def3bf707eb50324044da4f81ed9af6ca659d0ed31ad2cb1fd216201aa59d",
+      "digest": "abf65dd038f1035efef4ea673cc54c604920ec4680fd90fb0ac9a05b920b9f26",
       "path": "kube-apiserver",
       "providers": [
         {
-          "url": "https://dl.k8s.io/v1.37.2/bin/linux/amd64/kube-apiserver"
+          "url": "https://dl.k8s.io/v1.38.0/bin/linux/amd64/kube-apiserver"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 88670370,
+      "size": 90767520,
       "hash": "blake3",
-      "digest": "78a005c3b86e88c384cbef744adcf30b7aa7781c744d09b04e8129f153611ac5",
+      "digest": "a5edd539f1495998af594f80661afe0c0b3330775cb9a815864a0d97005d3126",
       "path": "kube-apiserver",
       "providers": [
         {
-          "url": "https://dl.k8s.io/v1.37.2/bin/linux/arm64/kube-apiserver"
+          "url": "https://dl.k8s.io/v1.38.0/bin/linux/arm64/kube-apiserver"
         }
       ]
     }

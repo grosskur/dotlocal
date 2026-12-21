@@ -4,55 +4,55 @@
   "name": "task",
   "platforms": {
     "macos-aarch64": {
-      "size": 15770964,
+      "size": 17458443,
       "hash": "blake3",
-      "digest": "51b136dc86a6965037638565e29186db38bdf332caf65cd1b54295816bfd7df9",
+      "digest": "349e2242f8b2db9a1e4e427d79a2a5099e8275154a264c34c47edf42a5bc749e",
       "format": "tar.gz",
       "path": "task",
       "providers": [
         {
-          "url": "https://github.com/go-task/task/releases/download/v3.54.0/task_darwin_arm64.tar.gz"
+          "url": "https://github.com/go-task/task/releases/download/v3.55.0/task_darwin_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/go-task/task",
-          "tag": "v3.54.0",
+          "tag": "v3.55.0",
           "name": "task_darwin_arm64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 14937073,
+      "size": 16560898,
       "hash": "blake3",
-      "digest": "e1120981badca198205aa02d78e0b17c963fcf7c25999366495653cb393002bf",
+      "digest": "1261c28674cbe95efd68cbd6a0c6fdf0ddad8d99fb342e47da93c7aefd8c0e8f",
       "format": "tar.gz",
       "path": "task",
       "providers": [
         {
-          "url": "https://github.com/go-task/task/releases/download/v3.54.0/task_linux_arm64.tar.gz"
+          "url": "https://github.com/go-task/task/releases/download/v3.55.0/task_linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/go-task/task",
-          "tag": "v3.54.0",
+          "tag": "v3.55.0",
           "name": "task_linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 16571251,
+      "size": 18363974,
       "hash": "blake3",
-      "digest": "b17f7d22c29aa284fdf24c0d50e43772ca4f88d05caf45bd1a5afd23ae9d129a",
+      "digest": "74a5c79aceec1ed1de3e1be72e0bf2dc46ee508c3c11ee942b5e0fbc43fed3aa",
       "format": "tar.gz",
       "path": "task",
       "providers": [
         {
-          "url": "https://github.com/go-task/task/releases/download/v3.54.0/task_linux_amd64.tar.gz"
+          "url": "https://github.com/go-task/task/releases/download/v3.55.0/task_linux_amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/go-task/task",
-          "tag": "v3.54.0",
+          "tag": "v3.55.0",
           "name": "task_linux_amd64.tar.gz"
         }
       ]

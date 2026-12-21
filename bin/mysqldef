@@ -4,55 +4,55 @@
   "name": "mysqldef",
   "platforms": {
     "macos-aarch64": {
-      "size": 3304165,
+      "size": 3476963,
       "hash": "blake3",
-      "digest": "7c08fe9b45337f00ac7e7e4e6cce4049ac9a3a7c56430e5b3fa1fbbe94938093",
+      "digest": "3c416566f60644352c54b1ae796e9044337e1ae7e51375d369323f1a43e89210",
       "format": "zip",
       "path": "mysqldef",
       "providers": [
         {
-          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.29/mysqldef_darwin_arm64.zip"
+          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.31/mysqldef_darwin_arm64.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sqldef/sqldef",
-          "tag": "v3.11.29",
+          "tag": "v3.11.31",
           "name": "mysqldef_darwin_arm64.zip"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 3189906,
+      "size": 3358305,
       "hash": "blake3",
-      "digest": "b55d741f909921a147829dd953d21aa21b2de293f62099a2d0cd4dbae16af277",
+      "digest": "0fbb423e6fabbb6e5108dd7aa6134d37ca122095e6bc04dd121dc101435bfa0d",
       "format": "tar.gz",
       "path": "mysqldef",
       "providers": [
         {
-          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.29/mysqldef_linux_arm64.tar.gz"
+          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.31/mysqldef_linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sqldef/sqldef",
-          "tag": "v3.11.29",
+          "tag": "v3.11.31",
           "name": "mysqldef_linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 3567541,
+      "size": 3748960,
       "hash": "blake3",
-      "digest": "f63be661ac8fd0fcce0c5c518e6d722d5ea841761bd6d38a17b4be391f51207a",
+      "digest": "b87d8fac4131d6301594b1be66f003bee0539d05b97ed5dfe5d3c257a9ee236c",
       "format": "tar.gz",
       "path": "mysqldef",
       "providers": [
         {
-          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.29/mysqldef_linux_amd64.tar.gz"
+          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.31/mysqldef_linux_amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sqldef/sqldef",
-          "tag": "v3.11.29",
+          "tag": "v3.11.31",
           "name": "mysqldef_linux_amd64.tar.gz"
         }
       ]

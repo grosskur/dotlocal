@@ -4,59 +4,59 @@
   "name": "cmake",
   "platforms": {
     "macos-aarch64": {
-      "size": 89451542,
+      "size": 92800526,
       "hash": "blake3",
-      "digest": "6452514d13c32bb6e602736a38bc30226cd02e000d61f2f650e25f2fe37ae514",
+      "digest": "8dd320a404170eb89bb0effcbcd893a2c9e3aeb2a3e45ce291da291415fc6289",
       "format": "tar.gz",
-      "path": "cmake-4.4.5-macos-universal/CMake.app/Contents/bin/cmake",
+      "path": "cmake-4.5.2-macos-universal/CMake.app/Contents/bin/cmake",
       "arg0": "underlying-executable",
       "providers": [
         {
-          "url": "https://github.com/Kitware/CMake/releases/download/v4.4.5/cmake-4.4.5-macos-universal.tar.gz"
+          "url": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/Kitware/CMake",
-          "tag": "v4.4.5",
-          "name": "cmake-4.4.5-macos-universal.tar.gz"
+          "tag": "v4.5.2",
+          "name": "cmake-4.5.2-macos-universal.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 52041209,
+      "size": 53727815,
       "hash": "blake3",
-      "digest": "cc39757cd196afa20bbfc1d4e9f149cf2b64fca002920902c72314d7e3585a07",
+      "digest": "7b4aabeb4bdd11618fc088140d05c1f8d92d1be9197ad72fa0037784f58eaef6",
       "format": "tar.gz",
-      "path": "cmake-4.4.5-linux-aarch64/bin/cmake",
+      "path": "cmake-4.5.2-linux-aarch64/bin/cmake",
       "arg0": "underlying-executable",
       "providers": [
         {
-          "url": "https://github.com/Kitware/CMake/releases/download/v4.4.5/cmake-4.4.5-linux-aarch64.tar.gz"
+          "url": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/Kitware/CMake",
-          "tag": "v4.4.5",
-          "name": "cmake-4.4.5-linux-aarch64.tar.gz"
+          "tag": "v4.5.2",
+          "name": "cmake-4.5.2-linux-aarch64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 64865573,
+      "size": 66999551,
       "hash": "blake3",
-      "digest": "ab90e3ba04691bd5b1e2a6e573f956ee1df4fcb95ac10bd1991fa21fdef6e4f3",
+      "digest": "ee14937518409dccb9f6675f55eb76815142ce29c112f44aa26a828347007bb1",
       "format": "tar.gz",
-      "path": "cmake-4.4.5-linux-x86_64/bin/cmake",
+      "path": "cmake-4.5.2-linux-x86_64/bin/cmake",
       "arg0": "underlying-executable",
       "providers": [
         {
-          "url": "https://github.com/Kitware/CMake/releases/download/v4.4.5/cmake-4.4.5-linux-x86_64.tar.gz"
+          "url": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/Kitware/CMake",
-          "tag": "v4.4.5",
-          "name": "cmake-4.4.5-linux-x86_64.tar.gz"
+          "tag": "v4.5.2",
+          "name": "cmake-4.5.2-linux-x86_64.tar.gz"
         }
       ]
     }

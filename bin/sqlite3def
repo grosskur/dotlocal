@@ -4,55 +4,55 @@
   "name": "sqlite3def",
   "platforms": {
     "macos-aarch64": {
-      "size": 3990380,
+      "size": 4193183,
       "hash": "blake3",
-      "digest": "d0931b3f0a9a6d85364732683db9693b1a7eab660036aa4611146d02b9f2eb85",
+      "digest": "edc88c20a05e98734ae2dde9d91400f085c7743475a5c43f60b0acb271412cb8",
       "format": "zip",
       "path": "sqlite3def",
       "providers": [
         {
-          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.29/sqlite3def_darwin_arm64.zip"
+          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.31/sqlite3def_darwin_arm64.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sqldef/sqldef",
-          "tag": "v3.11.29",
+          "tag": "v3.11.31",
           "name": "sqlite3def_darwin_arm64.zip"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 3896242,
+      "size": 4139999,
       "hash": "blake3",
-      "digest": "1f9bd4cc91463fda4362484154f0fd8af6fdc4d5467ca11e54b4c267cb7dd7f3",
+      "digest": "3f1afe2197111e33ee69a463881ff0009815c2bfaa42216eef7754b61fcd2b97",
       "format": "tar.gz",
       "path": "sqlite3def",
       "providers": [
         {
-          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.29/sqlite3def_linux_arm64.tar.gz"
+          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.31/sqlite3def_linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sqldef/sqldef",
-          "tag": "v3.11.29",
+          "tag": "v3.11.31",
           "name": "sqlite3def_linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 4179713,
+      "size": 4441213,
       "hash": "blake3",
-      "digest": "69fb069633713c58c06839ddd224032bf11e834ab5a861085de7cfa76b462c2a",
+      "digest": "258a53cb1c10b4dfce00ce15c48db93afb6093c2592f5ee7dc514873ff55c011",
       "format": "tar.gz",
       "path": "sqlite3def",
       "providers": [
         {
-          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.29/sqlite3def_linux_amd64.tar.gz"
+          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.31/sqlite3def_linux_amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sqldef/sqldef",
-          "tag": "v3.11.29",
+          "tag": "v3.11.31",
           "name": "sqlite3def_linux_amd64.tar.gz"
         }
       ]

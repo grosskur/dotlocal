@@ -4,56 +4,56 @@
   "name": "ant",
   "platforms": {
     "macos-aarch64": {
-      "size": 13347398,
+      "size": 14324687,
       "hash": "blake3",
-      "digest": "42de281e012571c646cf62727b710c308a6719fe767bf68699a1329d639158c3",
+      "digest": "4573002627f31bc3424111b0426dbed4a841f9272f50b249cf6358f5f886ea4d",
       "format": "zip",
       "path": "ant",
       "providers": [
         {
-          "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.4.0/ant_2.4.0_macos_arm64.zip"
+          "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_macos_arm64.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/anthropics/anthropic-cli",
-          "tag": "v2.4.0",
-          "name": "ant_2.4.0_macos_arm64.zip"
+          "tag": "v2.22.0",
+          "name": "ant_2.22.0_macos_arm64.zip"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 12623788,
+      "size": 13510688,
       "hash": "blake3",
-      "digest": "e336f3b9620375859107ebf2c19c66253de7294bba7df2436adc1aa966af573c",
+      "digest": "eba6402ce564495556b5d8f375b4859001a1c6de7611d2ad7c604055cf5b6e23",
       "format": "tar.gz",
       "path": "ant",
       "providers": [
         {
-          "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.4.0/ant_2.4.0_linux_arm64.tar.gz"
+          "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/anthropics/anthropic-cli",
-          "tag": "v2.4.0",
-          "name": "ant_2.4.0_linux_arm64.tar.gz"
+          "tag": "v2.22.0",
+          "name": "ant_2.22.0_linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 13596487,
+      "size": 14590575,
       "hash": "blake3",
-      "digest": "e3df716c4407bf5d3f6b706e9969dafc83b3c36c5c75c0215af8dc1de0960979",
+      "digest": "9666c41d2f30afa3bbc93d4000e58a2944f6f2adba9ddd5793fed3e418ec2b70",
       "format": "tar.gz",
       "path": "ant",
       "providers": [
         {
-          "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.4.0/ant_2.4.0_linux_amd64.tar.gz"
+          "url": "https://github.com/anthropics/anthropic-cli/releases/download/v2.22.0/ant_2.22.0_linux_amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/anthropics/anthropic-cli",
-          "tag": "v2.4.0",
-          "name": "ant_2.4.0_linux_amd64.tar.gz"
+          "tag": "v2.22.0",
+          "name": "ant_2.22.0_linux_amd64.tar.gz"
         }
       ]
     }

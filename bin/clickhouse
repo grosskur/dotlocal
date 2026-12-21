@@ -4,55 +4,55 @@
   "name": "clickhouse",
   "platforms": {
     "macos-aarch64": {
-      "size": 190539601,
+      "size": 171122822,
       "hash": "blake3",
-      "digest": "ef90bcf261fe75ef396f21624a8822c2903a7fe454716c0e1a476c8e368d1bc3",
+      "digest": "402578f245f3b7068b8d7487a12e5a58b526bc834284d62e2eed1d7c70ae6167",
       "path": "clickhouse",
       "providers": [
         {
-          "url": "https://github.com/ClickHouse/ClickHouse/releases/download/v26.10.2.103-stable/clickhouse-macos-aarch64"
+          "url": "https://github.com/ClickHouse/ClickHouse/releases/download/v26.12.2.9-stable/clickhouse-macos-aarch64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/ClickHouse/ClickHouse",
-          "tag": "v26.10.2.103-stable",
+          "tag": "v26.12.2.9-stable",
           "name": "clickhouse-macos-aarch64"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 238041607,
+      "size": 216416975,
       "hash": "blake3",
-      "digest": "7a9b88f58252f1fe6fc19e790a6deba0ced24ffed1a90633fefcdb61fad548e6",
+      "digest": "114801e3b06bcca968292ea99eac443492d4679f7afb1d53d1cd90db199ec9fa",
       "format": "tar.gz",
-      "path": "clickhouse-common-static-26.10.2.103/usr/bin/clickhouse",
+      "path": "clickhouse-common-static-26.12.2.9/usr/bin/clickhouse",
       "providers": [
         {
-          "url": "https://github.com/ClickHouse/ClickHouse/releases/download/v26.10.2.103-stable/clickhouse-common-static-26.10.2.103-arm64.tgz"
+          "url": "https://github.com/ClickHouse/ClickHouse/releases/download/v26.12.2.9-stable/clickhouse-common-static-26.12.2.9-arm64.tgz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/ClickHouse/ClickHouse",
-          "tag": "v26.10.2.103-stable",
-          "name": "clickhouse-common-static-26.10.2.103-arm64.tgz"
+          "tag": "v26.12.2.9-stable",
+          "name": "clickhouse-common-static-26.12.2.9-arm64.tgz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 264795238,
+      "size": 232520982,
       "hash": "blake3",
-      "digest": "a17df2d916e39cfa148eca20009482d3bd187f6903343354f4c2cfcccc9a3b4a",
+      "digest": "aaec92a3dbcebda0c2bd332fd142051a99e59a8230acc3a88521efb48f68e545",
       "format": "tar.gz",
-      "path": "clickhouse-common-static-26.10.2.103/usr/bin/clickhouse",
+      "path": "clickhouse-common-static-26.12.2.9/usr/bin/clickhouse",
       "providers": [
         {
-          "url": "https://github.com/ClickHouse/ClickHouse/releases/download/v26.10.2.103-stable/clickhouse-common-static-26.10.2.103-amd64.tgz"
+          "url": "https://github.com/ClickHouse/ClickHouse/releases/download/v26.12.2.9-stable/clickhouse-common-static-26.12.2.9-amd64.tgz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/ClickHouse/ClickHouse",
-          "tag": "v26.10.2.103-stable",
-          "name": "clickhouse-common-static-26.10.2.103-amd64.tgz"
+          "tag": "v26.12.2.9-stable",
+          "name": "clickhouse-common-static-26.12.2.9-amd64.tgz"
         }
       ]
     }

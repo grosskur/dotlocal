@@ -4,52 +4,52 @@
   "name": "pocket-id",
   "platforms": {
     "macos-aarch64": {
-      "size": 76728863,
+      "size": 90599768,
       "hash": "blake3",
-      "digest": "d033a0588d4ceb0b1a882b9f7f593726c711a62fb350c456784758fee913bbbb",
+      "digest": "6ac30afdc1387ab60cf4bf364efc46fbcad7dfda6d2502ed0289557cc3207ab6",
       "path": "pocket-id_darwin_arm64",
       "providers": [
         {
-          "url": "https://github.com/pocket-id/pocket-id/releases/download/v2.19.1/pocket-id_darwin_arm64"
+          "url": "https://github.com/pocket-id/pocket-id/releases/download/v3.3.0/pocket-id_darwin_arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/pocket-id/pocket-id",
-          "tag": "v2.19.1",
+          "tag": "v3.3.0",
           "name": "pocket-id_darwin_arm64"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 74186912,
+      "size": 87490720,
       "hash": "blake3",
-      "digest": "c53430e06a75e1e5f7ec6cbfa80f050c6fe184f78b98dc1840ad27177e3ed3f3",
+      "digest": "823d0b6539f9cb40be1f847e171736dc7d4c408328ca96c2faa0f07ddeab02c2",
       "path": "pocket-id_linux_arm64",
       "providers": [
         {
-          "url": "https://github.com/pocket-id/pocket-id/releases/download/v2.19.1/pocket-id_linux_arm64"
+          "url": "https://github.com/pocket-id/pocket-id/releases/download/v3.3.0/pocket-id_linux_arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/pocket-id/pocket-id",
-          "tag": "v2.19.1",
+          "tag": "v3.3.0",
           "name": "pocket-id_linux_arm64"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 79376544,
+      "size": 93511840,
       "hash": "blake3",
-      "digest": "90770aad2cd600a40ca34a564321f0cec020af3c62f65ac3cd35083dcbae678e",
+      "digest": "77b1bfcdd98685fc1fbe7b568c653fe36ebc3ef1d450d590366db13bbaee5102",
       "path": "pocket-id_linux_amd64",
       "providers": [
         {
-          "url": "https://github.com/pocket-id/pocket-id/releases/download/v2.19.1/pocket-id_linux_amd64"
+          "url": "https://github.com/pocket-id/pocket-id/releases/download/v3.3.0/pocket-id_linux_amd64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/pocket-id/pocket-id",
-          "tag": "v2.19.1",
+          "tag": "v3.3.0",
           "name": "pocket-id_linux_amd64"
         }
       ]

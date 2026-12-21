@@ -4,56 +4,56 @@
   "name": "watchexec",
   "platforms": {
     "macos-aarch64": {
-      "size": 2069904,
+      "size": 2285120,
       "hash": "blake3",
-      "digest": "23641918adcf22cce1408e472a41b7e06ad4797bd4bf888b782ee6e7bac7a105",
+      "digest": "c01a61c732ba98ec5bf1b303d1b4f57488930dd7065d03f3ec94f12212b35173",
       "format": "tar.xz",
-      "path": "watchexec-2.8.0-aarch64-apple-darwin/watchexec",
+      "path": "watchexec-2.9.1-aarch64-apple-darwin/watchexec",
       "providers": [
         {
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-aarch64-apple-darwin.tar.xz"
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-apple-darwin.tar.xz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/watchexec/watchexec",
-          "tag": "v2.8.0",
-          "name": "watchexec-2.8.0-aarch64-apple-darwin.tar.xz"
+          "tag": "v2.9.1",
+          "name": "watchexec-2.9.1-aarch64-apple-darwin.tar.xz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 2529616,
+      "size": 2627344,
       "hash": "blake3",
-      "digest": "fe895fe8eb82ddecdad19a8a985df831864c582df1d3454272df5230bd736221",
+      "digest": "95e7960183767789d407fcad328e748df433d77aa68aa6ee78a05f81d0c0c710",
       "format": "tar.xz",
-      "path": "watchexec-2.8.0-aarch64-unknown-linux-gnu/watchexec",
+      "path": "watchexec-2.9.1-aarch64-unknown-linux-gnu/watchexec",
       "providers": [
         {
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-aarch64-unknown-linux-gnu.tar.xz"
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/watchexec/watchexec",
-          "tag": "v2.8.0",
-          "name": "watchexec-2.8.0-aarch64-unknown-linux-gnu.tar.xz"
+          "tag": "v2.9.1",
+          "name": "watchexec-2.9.1-aarch64-unknown-linux-gnu.tar.xz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 2940160,
+      "size": 3047172,
       "hash": "blake3",
-      "digest": "4dff62532ea15eed7ae27ebe578ce0529bba06a7eb59bef875d4613f1cb6bbed",
+      "digest": "42e48bf84f34830fb6c41cb4a7e203fd3730f2d966063e2758e526e9f0d8abda",
       "format": "tar.xz",
-      "path": "watchexec-2.8.0-x86_64-unknown-linux-gnu/watchexec",
+      "path": "watchexec-2.9.1-x86_64-unknown-linux-gnu/watchexec",
       "providers": [
         {
-          "url": "https://github.com/watchexec/watchexec/releases/download/v2.8.0/watchexec-2.8.0-x86_64-unknown-linux-gnu.tar.xz"
+          "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/watchexec/watchexec",
-          "tag": "v2.8.0",
-          "name": "watchexec-2.8.0-x86_64-unknown-linux-gnu.tar.xz"
+          "tag": "v2.9.1",
+          "name": "watchexec-2.9.1-x86_64-unknown-linux-gnu.tar.xz"
         }
       ]
     }

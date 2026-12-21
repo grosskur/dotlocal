@@ -4,71 +4,71 @@
   "name": "cloudflared",
   "platforms": {
     "macos-aarch64": {
-      "size": 19847161,
+      "size": 20120113,
       "hash": "blake3",
-      "digest": "6f9943a142a7bfd088917aca4086cd63fc61ea4a149948e10cd15e85d0e98cac",
+      "digest": "66644e8a908930af3e22269ae6f19cb30d7b625e4897681c28c4606700d15f5e",
       "format": "tar.gz",
       "path": "cloudflared",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.10.7/cloudflared-darwin-arm64.tgz"
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-darwin-arm64.tgz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cloudflared",
-          "tag": "2026.10.7",
+          "tag": "2026.12.2",
           "name": "cloudflared-darwin-arm64.tgz"
         }
       ]
     },
     "macos-x86_64": {
-      "size": 21834416,
+      "size": 22082726,
       "hash": "blake3",
-      "digest": "a7f59a10cb27b5b2520bc1106fcda8433fe84652001b1c16d3ce114a02a4888e",
+      "digest": "b338dbc27a6ef592743ef913fe47c34f1b73dfa7cda652e57ec97d92027a557e",
       "format": "tar.gz",
       "path": "cloudflared",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.10.7/cloudflared-darwin-amd64.tgz"
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-darwin-amd64.tgz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cloudflared",
-          "tag": "2026.10.7",
+          "tag": "2026.12.2",
           "name": "cloudflared-darwin-amd64.tgz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 40274445,
+      "size": 40733367,
       "hash": "blake3",
-      "digest": "36e0d8ca057182f809864d49914ae15b19c9736693d80e59931a2435b7eb9b9c",
+      "digest": "34b9fc8044a43d7a2383e4ea9355876ff677b4d0c88f2d3ff635ca78dc05b3df",
       "path": "cloudflared-linux-amd64",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.10.7/cloudflared-linux-amd64"
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-amd64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cloudflared",
-          "tag": "2026.10.7",
+          "tag": "2026.12.2",
           "name": "cloudflared-linux-amd64"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 37667293,
+      "size": 38129246,
       "hash": "blake3",
-      "digest": "9689bf4fc408b0f53ed828ce5085fdc820fca3f61386e8806f22510c04cd7ad9",
+      "digest": "8d183aaccbf6fb5d5a1381e0b30eaf29558739220e68e0d4a412a1bfb51d56e4",
       "path": "cloudflare-linux-arm64",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.10.7/cloudflared-linux-arm64"
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cloudflared",
-          "tag": "2026.10.7",
+          "tag": "2026.12.2",
           "name": "cloudflared-linux-arm64"
         }
       ]

@@ -4,55 +4,55 @@
   "name": "mprocs",
   "platforms": {
     "macos-aarch64": {
-      "size": 2606721,
+      "size": 2833420,
       "hash": "blake3",
-      "digest": "82ed4aca457f3d06f5e702f2087185409acf137bade8c45db76852be14b2ac3a",
+      "digest": "96dabc56b407873f37214c7c71809df83e2d7dee5a3abca76e1f83f2f5b355ab",
       "format": "tar.gz",
       "path": "dekit",
       "providers": [
         {
-          "url": "https://github.com/pvolok/dekit/releases/download/v0.10.3/dekit-aarch64-apple-darwin.tar.gz"
+          "url": "https://github.com/pvolok/dekit/releases/download/v0.12.0/dekit-aarch64-apple-darwin.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/pvolok/dekit",
-          "tag": "v0.10.3",
+          "tag": "v0.12.0",
           "name": "dekit-aarch64-apple-darwin.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 2924035,
+      "size": 3166118,
       "hash": "blake3",
-      "digest": "51030377e497ec7db440411e8a62d119210adbf5004fef642f777b98f044edd6",
+      "digest": "ce023b857fb6b7d3945b97f07ba79ca4e1c01ca92299d3e0119cff2761a3ea03",
       "format": "tar.gz",
       "path": "dekit",
       "providers": [
         {
-          "url": "https://github.com/pvolok/dekit/releases/download/v0.10.3/dekit-aarch64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/pvolok/dekit/releases/download/v0.12.0/dekit-aarch64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/pvolok/dekit",
-          "tag": "v0.10.3",
+          "tag": "v0.12.0",
           "name": "dekit-aarch64-unknown-linux-musl.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 3030345,
+      "size": 3296281,
       "hash": "blake3",
-      "digest": "2d43fcb4b970cb8db01fde35e9d870d8018051ba7e8be290fa4bd3f0006b2943",
+      "digest": "465d7df9d97e50b66f13a4be1acbd8254305bd6bd6eb08086caddfb7cd40a963",
       "format": "tar.gz",
       "path": "dekit",
       "providers": [
         {
-          "url": "https://github.com/pvolok/dekit/releases/download/v0.10.3/dekit-x86_64-unknown-linux-musl.tar.gz"
+          "url": "https://github.com/pvolok/dekit/releases/download/v0.12.0/dekit-x86_64-unknown-linux-musl.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/pvolok/dekit",
-          "tag": "v0.10.3",
+          "tag": "v0.12.0",
           "name": "dekit-x86_64-unknown-linux-musl.tar.gz"
         }
       ]

@@ -4,73 +4,73 @@
   "name": "k9s",
   "platforms": {
     "macos-aarch64": {
-      "size": 39201894,
+      "size": 41853183,
       "hash": "blake3",
-      "digest": "c1af531c3f0cbd5578d6e20b3aaefab297240be5c756a17f4469b46506733063",
+      "digest": "323c3b90f5e0c7f31e699169afa029291a8969ca07775f8f1bde87395ff6e165",
       "format": "tar.gz",
       "path": "k9s",
       "providers": [
         {
-          "url": "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Darwin_arm64.tar.gz"
+          "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/derailed/k9s",
-          "tag": "v0.51.0",
+          "tag": "v0.60.0",
           "name": "k9s_Darwin_arm64.tar.gz"
         }
       ]
     },
     "macos-x86_64": {
-      "size": 42172258,
+      "size": 45062262,
       "hash": "blake3",
-      "digest": "da33f5b0574ce17ecfcb8140871f9ce132e52cb45eba4fd9bf7a4d974baa19a9",
+      "digest": "7fc35779f2943c379a01a9a1afdabdaf4c1665d3c8667fcc3968d5b5207f2b4c",
       "format": "tar.gz",
       "path": "k9s",
       "providers": [
         {
-          "url": "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Darwin_amd64.tar.gz"
+          "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/derailed/k9s",
-          "tag": "v0.51.0",
+          "tag": "v0.60.0",
           "name": "k9s_Darwin_amd64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 37438999,
+      "size": 40023931,
       "hash": "blake3",
-      "digest": "a1a7baab763a394c615462e77d17e60eaf3a9a04ec8c7288087039166c197756",
+      "digest": "c9c431f126514a1fbbd3ef0f939432dfef113e561826dae43c8a2209a27e62a9",
       "format": "tar.gz",
       "path": "k9s",
       "providers": [
         {
-          "url": "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Linux_arm64.tar.gz"
+          "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/derailed/k9s",
-          "tag": "v0.51.0",
+          "tag": "v0.60.0",
           "name": "k9s_Linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 41387759,
+      "size": 44268568,
       "hash": "blake3",
-      "digest": "080b21cc2d49186768ecb3ac60d5da8ff6e99703f8c212f671abed994847b3a2",
+      "digest": "320e852ad8e72deb648d51ff0a017bc0f6dca9ca25ee3202a154ebd652462fb8",
       "format": "tar.gz",
       "path": "k9s",
       "providers": [
         {
-          "url": "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Linux_amd64.tar.gz"
+          "url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/derailed/k9s",
-          "tag": "v0.51.0",
+          "tag": "v0.60.0",
           "name": "k9s_Linux_amd64.tar.gz"
         }
       ]

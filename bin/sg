@@ -4,55 +4,55 @@
   "name": "sg",
   "platforms": {
     "macos-aarch64": {
-      "size": 8626879,
+      "size": 8911538,
       "hash": "blake3",
-      "digest": "1bd3e3ffe906119b5e8f3e14d41e9fe0880a31800a89c2df6524d4f91671af0c",
+      "digest": "657fb4100490ef2504a71037873b9116f8f2e4ae6f910f3e62907daca82d5eb0",
       "format": "zip",
       "path": "sg",
       "providers": [
         {
-          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.0/app-aarch64-apple-darwin.zip"
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-apple-darwin.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/ast-grep/ast-grep",
-          "tag": "0.51.0",
+          "tag": "0.51.4",
           "name": "app-aarch64-apple-darwin.zip"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 8511534,
+      "size": 8790763,
       "hash": "blake3",
-      "digest": "622f2e653a54759de458eec7e02e100e530bbf84aff104c5d066bc89cc536599",
+      "digest": "15d9891a1b9c34cdb3310da7a175f095cf64622f0784f9481b910859bbc42c42",
       "format": "zip",
       "path": "sg",
       "providers": [
         {
-          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.0/app-aarch64-unknown-linux-gnu.zip"
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-unknown-linux-gnu.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/ast-grep/ast-grep",
-          "tag": "0.51.0",
+          "tag": "0.51.4",
           "name": "app-aarch64-unknown-linux-gnu.zip"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 8857052,
+      "size": 9141194,
       "hash": "blake3",
-      "digest": "ceff5d0d0c79363e96c0c2748a9cf6d7af054a3ba0fa22a7ff126de600bf8b02",
+      "digest": "8c7a060d5612e6d79679ddb7d87b2eb50820825fbb347bb37413c82d79459e3c",
       "format": "zip",
       "path": "sg",
       "providers": [
         {
-          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.0/app-x86_64-unknown-linux-gnu.zip"
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-unknown-linux-gnu.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/ast-grep/ast-grep",
-          "tag": "0.51.0",
+          "tag": "0.51.4",
           "name": "app-x86_64-unknown-linux-gnu.zip"
         }
       ]

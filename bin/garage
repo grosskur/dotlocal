@@ -4,24 +4,24 @@
   "name": "garage",
   "platforms": {
     "linux-aarch64": {
-      "size": 65920568,
+      "size": 67091096,
       "hash": "blake3",
-      "digest": "ee651374dc5af5653db90896309e79025dfadd0e41d436a366de68180e7d0b94",
+      "digest": "caa0f580caad862a7e7bea1dd223c6f44fffdf92e36631020dd4c57fd0146bf5",
       "path": "garage",
       "providers": [
         {
-          "url": "https://garagehq.deuxfleurs.fr/_releases/v2.5.0/aarch64-unknown-linux-musl/garage"
+          "url": "https://garagehq.deuxfleurs.fr/_releases/v2.6.0/aarch64-unknown-linux-musl/garage"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 69426824,
+      "size": 70726648,
       "hash": "blake3",
-      "digest": "b0adc44695bb3338225abab08ebf93f351fd5ede4488937297071a1d17839e4a",
+      "digest": "cf5ac028400843dd1540bfc71deb4646f8669060a1733d5c53ce1d551b73a377",
       "path": "garage",
       "providers": [
         {
-          "url": "https://garagehq.deuxfleurs.fr/_releases/v2.5.0/x86_64-unknown-linux-musl/garage"
+          "url": "https://garagehq.deuxfleurs.fr/_releases/v2.6.0/x86_64-unknown-linux-musl/garage"
         }
       ]
     }

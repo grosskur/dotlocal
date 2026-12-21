@@ -4,52 +4,52 @@
   "name": "zot",
   "platforms": {
     "linux-aarch64": {
-      "size": 211288364,
+      "size": 219873580,
       "hash": "blake3",
-      "digest": "e51df57f795bdcaa37907d3a2d14c89a615f7ddf93474a2143b3730f31d5a8de",
+      "digest": "46c2fd56bef4f2f532799bfe2aa70b2420b5132cf3a8cb1679f896f4830a82a3",
       "path": "zot-linux-arm64",
       "providers": [
         {
-          "url": "https://github.com/project-zot/zot/releases/download/v2.1.22/zot-linux-arm64"
+          "url": "https://github.com/project-zot/zot/releases/download/v2.1.24/zot-linux-arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/project-zot/zot",
-          "tag": "v2.1.22",
+          "tag": "v2.1.24",
           "name": "zot-linux-arm64"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 226423084,
+      "size": 235938092,
       "hash": "blake3",
-      "digest": "a624e3a539221fe0cdbda4f03fb14ded23af53ab7fee2943b23d220473df065b",
+      "digest": "4ae4c69f589903b7e7edbee3b6b10f16495c34b0d2eb26817497440ceb268995",
       "path": "zot-linux-amd64",
       "providers": [
         {
-          "url": "https://github.com/project-zot/zot/releases/download/v2.1.22/zot-linux-amd64"
+          "url": "https://github.com/project-zot/zot/releases/download/v2.1.24/zot-linux-amd64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/project-zot/zot",
-          "tag": "v2.1.22",
+          "tag": "v2.1.24",
           "name": "zot-linux-amd64"
         }
       ]
     },
     "macos-aarch64": {
-      "size": 196721522,
+      "size": 204390338,
       "hash": "blake3",
-      "digest": "dab1ab0d9890c682eaf4b8c5c4c4fb4a4b77f9e3d46c8189555a9e966e292d42",
+      "digest": "2c1599d2a066bcbb81c45ace7b09382433f0bfecc3e2889bc7cc913441d876e6",
       "path": "zot-darwin-arm64",
       "providers": [
         {
-          "url": "https://github.com/project-zot/zot/releases/download/v2.1.22/zot-darwin-arm64"
+          "url": "https://github.com/project-zot/zot/releases/download/v2.1.24/zot-darwin-arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/project-zot/zot",
-          "tag": "v2.1.22",
+          "tag": "v2.1.24",
           "name": "zot-darwin-arm64"
         }
       ]

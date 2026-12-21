@@ -4,55 +4,55 @@
   "name": "templ",
   "platforms": {
     "macos-aarch64": {
-      "size": 5972294,
+      "size": 5980035,
       "hash": "blake3",
-      "digest": "4e505a83bef07028749d255b36308dbd83a5dc857fd2ad6ee6887f31ba7e473c",
+      "digest": "6ee160874e724d01128dbe4d7657f7826feb3994ed62a53c4416b9c5fb937fa7",
       "format": "tar.gz",
       "path": "templ",
       "providers": [
         {
-          "url": "https://github.com/a-h/templ/releases/download/v0.3.1100/templ_Darwin_arm64.tar.gz"
+          "url": "https://github.com/a-h/templ/releases/download/v0.3.1118/templ_Darwin_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/a-h/templ",
-          "tag": "v0.3.1100",
+          "tag": "v0.3.1118",
           "name": "templ_Darwin_arm64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 5708797,
+      "size": 5717126,
       "hash": "blake3",
-      "digest": "321fcc806bb38181a33c3048b49022cf92fc6d3fbd2a0a014127a36a117c898e",
+      "digest": "dfc51228a7b56225b9fd94f78e171e1c2d1250971684d8f8013b26c0872f806f",
       "format": "tar.gz",
       "path": "templ",
       "providers": [
         {
-          "url": "https://github.com/a-h/templ/releases/download/v0.3.1100/templ_Linux_arm64.tar.gz"
+          "url": "https://github.com/a-h/templ/releases/download/v0.3.1118/templ_Linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/a-h/templ",
-          "tag": "v0.3.1100",
+          "tag": "v0.3.1118",
           "name": "templ_Linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 6282781,
+      "size": 6286654,
       "hash": "blake3",
-      "digest": "18eba7cc7173322f7fb359575c7db04e02698bad506f19360d03b3fcff8d8b5e",
+      "digest": "f0de3304f4d152af450ab2d6ab7a6a09af27748b8ec5f3bcd8ba9489a2383310",
       "format": "tar.gz",
       "path": "templ",
       "providers": [
         {
-          "url": "https://github.com/a-h/templ/releases/download/v0.3.1100/templ_Linux_x86_64.tar.gz"
+          "url": "https://github.com/a-h/templ/releases/download/v0.3.1118/templ_Linux_x86_64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/a-h/templ",
-          "tag": "v0.3.1100",
+          "tag": "v0.3.1118",
           "name": "templ_Linux_x86_64.tar.gz"
         }
       ]

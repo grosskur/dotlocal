@@ -4,74 +4,74 @@
   "name": "gh",
   "platforms": {
     "macos-aarch64": {
-      "size": 14106091,
+      "size": 14320655,
       "hash": "blake3",
-      "digest": "5268724952e35144b9ddcb47464064e9a0f5db1754778ed3597df41e390a7b28",
+      "digest": "4a15191791f0688e199c942e7a63b5fc7593a72321c511ecbe0aec29e75a917f",
       "format": "zip",
-      "path": "gh_2.103.3_macOS_arm64/bin/gh",
+      "path": "gh_2.108.0_macOS_arm64/bin/gh",
       "providers": [
         {
-          "url": "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_macOS_arm64.zip"
+          "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_arm64.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cli/cli",
-          "tag": "v2.103.3",
-          "name": "gh_2.103.3_macOS_arm64.zip"
+          "tag": "v2.108.0",
+          "name": "gh_2.108.0_macOS_arm64.zip"
         }
       ]
     },
     "macos-x86_64": {
-      "size": 15702601,
+      "size": 15944025,
       "hash": "blake3",
-      "digest": "6d77c8061fb45dc2f3562542d2d8934eef6e2f4b58cb3a91c36f0406b75499c1",
+      "digest": "cc0b7ebbc44a2bfda7047b9e5eb7b59e6279b02a95802a646ab917990b4921b1",
       "format": "zip",
-      "path": "gh_2.103.3_macOS_amd64/bin/gh",
+      "path": "gh_2.108.0_macOS_amd64/bin/gh",
       "providers": [
         {
-          "url": "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_macOS_amd64.zip"
+          "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_amd64.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cli/cli",
-          "tag": "v2.103.3",
-          "name": "gh_2.103.3_macOS_amd64.zip"
+          "tag": "v2.108.0",
+          "name": "gh_2.108.0_macOS_amd64.zip"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 13661485,
+      "size": 13866349,
       "hash": "blake3",
-      "digest": "13b616cc44d55a0d8d7f5f5d24f7907ce1873bd9e1c562dfbfd631b974588ed8",
+      "digest": "ef8be8fef180b3e30e9c27fb03cfb552a2ac5c8d0ca6fd761f87aac6c829f911",
       "format": "tar.gz",
-      "path": "gh_2.103.3_linux_arm64/bin/gh",
+      "path": "gh_2.108.0_linux_arm64/bin/gh",
       "providers": [
         {
-          "url": "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_arm64.tar.gz"
+          "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cli/cli",
-          "tag": "v2.103.3",
-          "name": "gh_2.103.3_linux_arm64.tar.gz"
+          "tag": "v2.108.0",
+          "name": "gh_2.108.0_linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 15031972,
+      "size": 15257291,
       "hash": "blake3",
-      "digest": "09a8c86c1b3ba32c83c86bf84e58fe3dfeab6aa8fcca5d0489acf638db8ea192",
+      "digest": "c9440a58a583aa8c6b5e29673a6ecaf1545c6257250e504259b53da7a9a6e1de",
       "format": "tar.gz",
-      "path": "gh_2.103.3_linux_amd64/bin/gh",
+      "path": "gh_2.108.0_linux_amd64/bin/gh",
       "providers": [
         {
-          "url": "https://github.com/cli/cli/releases/download/v2.103.3/gh_2.103.3_linux_amd64.tar.gz"
+          "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cli/cli",
-          "tag": "v2.103.3",
-          "name": "gh_2.103.3_linux_amd64.tar.gz"
+          "tag": "v2.108.0",
+          "name": "gh_2.108.0_linux_amd64.tar.gz"
         }
       ]
     }

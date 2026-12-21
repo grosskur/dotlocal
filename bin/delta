@@ -4,56 +4,56 @@
   "name": "delta",
   "platforms": {
     "macos-aarch64": {
-      "size": 3022152,
+      "size": 7448336,
       "hash": "blake3",
-      "digest": "2173721ed55e89cf20472e0a94a8fa176390cae6b6382b132bc7b8a82733de30",
+      "digest": "fa81d9b767025830844968daa16b630be311b88ee3a33b5f6be607669b31e703",
       "format": "tar.gz",
-      "path": "delta-0.20.1-aarch64-apple-darwin/delta",
+      "path": "delta-0.25.0-aarch64-apple-darwin/delta",
       "providers": [
         {
-          "url": "https://github.com/dandavison/delta/releases/download/0.20.1/delta-0.20.1-aarch64-apple-darwin.tar.gz"
+          "url": "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-apple-darwin.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/dandavison/delta",
-          "tag": "0.20.1",
-          "name": "delta-0.20.1-aarch64-apple-darwin.tar.gz"
+          "tag": "0.25.0",
+          "name": "delta-0.25.0-aarch64-apple-darwin.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 3158438,
+      "size": 7845905,
       "hash": "blake3",
-      "digest": "ade038c572bc07fba5aeec8add5ba128a4f1867779533709a9bf61cac3060d71",
+      "digest": "1dc77629940781125e27350735bf59cce15657709662adb9efe98cad14e6b0db",
       "format": "tar.gz",
-      "path": "delta-0.20.1-aarch64-unknown-linux-gnu/delta",
+      "path": "delta-0.25.0-aarch64-unknown-linux-gnu/delta",
       "providers": [
         {
-          "url": "https://github.com/dandavison/delta/releases/download/0.20.1/delta-0.20.1-aarch64-unknown-linux-gnu.tar.gz"
+          "url": "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/dandavison/delta",
-          "tag": "0.20.1",
-          "name": "delta-0.20.1-aarch64-unknown-linux-gnu.tar.gz"
+          "tag": "0.25.0",
+          "name": "delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 3338688,
+      "size": 8598592,
       "hash": "blake3",
-      "digest": "c5674460c85df8d04790c0eb936a52b6a6bb6317764fa80732474f058492b39a",
+      "digest": "452bf07c0a6e69c7abcd5090153bd8323d11c96426fc616882cb6dffab140110",
       "format": "tar.gz",
-      "path": "delta-0.20.1-x86_64-unknown-linux-gnu/delta",
+      "path": "delta-0.25.0-x86_64-unknown-linux-gnu/delta",
       "providers": [
         {
-          "url": "https://github.com/dandavison/delta/releases/download/0.20.1/delta-0.20.1-x86_64-unknown-linux-gnu.tar.gz"
+          "url": "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/dandavison/delta",
-          "tag": "0.20.1",
-          "name": "delta-0.20.1-x86_64-unknown-linux-gnu.tar.gz"
+          "tag": "0.25.0",
+          "name": "delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
         }
       ]
     }

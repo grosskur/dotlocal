@@ -4,70 +4,70 @@
   "name": "shfmt",
   "platforms": {
     "macos-aarch64": {
-      "size": 3391698,
+      "size": 3493026,
       "hash": "blake3",
-      "digest": "1cde7de011c1117d3673bfe6b81e459c3f5779ad647e616b055199ca1b571e93",
-      "path": "shfmt_v3.14.1_darwin_arm64",
+      "digest": "be5847b874c7b880b3dc0d42c30fbb2c8700b85ed15218ec72d3551760552af8",
+      "path": "shfmt_v3.15.0_darwin_arm64",
       "providers": [
         {
-          "url": "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_darwin_arm64"
+          "url": "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_darwin_arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/mvdan/sh",
-          "tag": "v3.14.1",
-          "name": "shfmt_v3.14.1_darwin_arm64"
+          "tag": "v3.15.0",
+          "name": "shfmt_v3.15.0_darwin_arm64"
         }
       ]
     },
     "macos-x86_64": {
-      "size": 3578256,
+      "size": 3695184,
       "hash": "blake3",
-      "digest": "9aa2dd18996b6d95e204c095afe69ea21f9ca31cd2b53879d86ee545d21dc4cd",
-      "path": "shfmt_v3.14.1_darwin_amd64",
+      "digest": "ac30ca918b4a6e18eda54554fa16197d0d8f405c2535fcf6b913e2dc7f3b1a27",
+      "path": "shfmt_v3.15.0_darwin_amd64",
       "providers": [
         {
-          "url": "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_darwin_amd64"
+          "url": "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_darwin_amd64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/mvdan/sh",
-          "tag": "v3.14.1",
-          "name": "shfmt_v3.14.1_darwin_amd64"
+          "tag": "v3.15.0",
+          "name": "shfmt_v3.15.0_darwin_amd64"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 3342496,
+      "size": 3473568,
       "hash": "blake3",
-      "digest": "7f546ee91aef148b5e048a9ebac30627bf11f74298a34c7709dc6c8f75fcd832",
-      "path": "shfmt_v3.14.1_linux_arm64",
+      "digest": "d1dcd01b2286d4b5eb6e899602ce2fb7f22d725658b9f37c1f88821b67c4c1af",
+      "path": "shfmt_v3.15.0_linux_arm64",
       "providers": [
         {
-          "url": "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_arm64"
+          "url": "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/mvdan/sh",
-          "tag": "v3.14.1",
-          "name": "shfmt_v3.14.1_linux_arm64"
+          "tag": "v3.15.0",
+          "name": "shfmt_v3.15.0_linux_arm64"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 3571872,
+      "size": 3682464,
       "hash": "blake3",
-      "digest": "28ce07ccc9798fe3d046bed68eb839fa6875fbc77df873aa77e8369ae03763c9",
-      "path": "shfmt_v3.14.1_linux_amd64",
+      "digest": "827e3d7c5a95b0e6cff26536b1d5405be76a1bdcb99c3869918ee1a239de52cd",
+      "path": "shfmt_v3.15.0_linux_amd64",
       "providers": [
         {
-          "url": "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_amd64"
+          "url": "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_amd64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/mvdan/sh",
-          "tag": "v3.14.1",
-          "name": "shfmt_v3.14.1_linux_amd64"
+          "tag": "v3.15.0",
+          "name": "shfmt_v3.15.0_linux_amd64"
         }
       ]
     }

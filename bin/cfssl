@@ -4,70 +4,70 @@
   "name": "cfssl",
   "platforms": {
     "macos-x86_64": {
-      "size": 17406624,
+      "size": 17431336,
       "hash": "blake3",
-      "digest": "fd31dec7307305af4e51dc3a3a5de8b9bce396e7308ec586c1275dbf1c03ebf4",
-      "path": "cfssl_1.7.1_darwin_amd64",
+      "digest": "c2204d47446069d4fa42bd4913f9b910cdf7d5ae173a2883e540be41fb8e3fe0",
+      "path": "cfssl_1.7.2_darwin_amd64",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_darwin_amd64"
+          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_darwin_amd64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cfssl",
-          "tag": "v1.7.1",
-          "name": "cfssl_1.7.1_darwin_amd64"
+          "tag": "v1.7.2",
+          "name": "cfssl_1.7.2_darwin_amd64"
         }
       ]
     },
     "macos-aarch64": {
-      "size": 16363138,
+      "size": 16412802,
       "hash": "blake3",
-      "digest": "2c738f5d183cf8e1d373de2d0687b99e9faf05afb40c6a92c17c96da04d2353a",
-      "path": "cfssl_1.7.1_darwin_arm64",
+      "digest": "1977601aee73b960499a6728fe55757d843bb8fca0e2ebea4f19be148030dea0",
+      "path": "cfssl_1.7.2_darwin_arm64",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_darwin_arm64"
+          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_darwin_arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cfssl",
-          "tag": "v1.7.1",
-          "name": "cfssl_1.7.1_darwin_arm64"
+          "tag": "v1.7.2",
+          "name": "cfssl_1.7.2_darwin_arm64"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 15720608,
+      "size": 15749280,
       "hash": "blake3",
-      "digest": "7b5b1e170f622692d5925af4f15b0f55d30e47360861b9154ab2f7e3c7d486f0",
-      "path": "cfssl_1.7.1_linux_amd64",
+      "digest": "d5c99442da97679e6b96de236f15ca8d7f49e8d6afd849d3c55b92d24a196a5a",
+      "path": "cfssl_1.7.2_linux_amd64",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_linux_amd64"
+          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_linux_amd64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cfssl",
-          "tag": "v1.7.1",
-          "name": "cfssl_1.7.1_linux_amd64"
+          "tag": "v1.7.2",
+          "name": "cfssl_1.7.2_linux_amd64"
         }
       ]
     },
     "linux-aarch64": {
       "size": 14745760,
       "hash": "blake3",
-      "digest": "d10cc10243887c38c4a739c3785ac7aceccc2e74fe67601e315eefad9826542b",
-      "path": "cfssl_1.7.1_linux_arm64",
+      "digest": "d5ef2f7201a6745641bcf4e5af53ca8f11bbe69367f6cfef60696cbe9beac614",
+      "path": "cfssl_1.7.2_linux_arm64",
       "providers": [
         {
-          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_linux_arm64"
+          "url": "https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_linux_arm64"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/cloudflare/cfssl",
-          "tag": "v1.7.1",
-          "name": "cfssl_1.7.1_linux_arm64"
+          "tag": "v1.7.2",
+          "name": "cfssl_1.7.2_linux_arm64"
         }
       ]
     }

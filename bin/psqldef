@@ -4,55 +4,55 @@
   "name": "psqldef",
   "platforms": {
     "macos-aarch64": {
-      "size": 6076954,
+      "size": 6251585,
       "hash": "blake3",
-      "digest": "4dfba8190ae2828abbfd848ebc50182d4f24282ce5c2eea8bb4be6f9d30dc6c2",
+      "digest": "d4ac75f4c2c9d4d82edcda341369746bc98a41bbc6562665e8543a32b73486ce",
       "format": "zip",
       "path": "psqldef",
       "providers": [
         {
-          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.29/psqldef_darwin_arm64.zip"
+          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.31/psqldef_darwin_arm64.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sqldef/sqldef",
-          "tag": "v3.11.29",
+          "tag": "v3.11.31",
           "name": "psqldef_darwin_arm64.zip"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 5824653,
+      "size": 5991824,
       "hash": "blake3",
-      "digest": "6cf19e350404478808cdd2b75e8f4424e39e5d93347d7d79fbc80568f6d66dde",
+      "digest": "fcbb1094b7d57cb35e70baed1fdf11ac44842121aa3f2c425876511cfa24a454",
       "format": "tar.gz",
       "path": "psqldef",
       "providers": [
         {
-          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.29/psqldef_linux_arm64.tar.gz"
+          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.31/psqldef_linux_arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sqldef/sqldef",
-          "tag": "v3.11.29",
+          "tag": "v3.11.31",
           "name": "psqldef_linux_arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 6432153,
+      "size": 6615189,
       "hash": "blake3",
-      "digest": "33bb41fa4ade516a77c86f54e6dd588903cc54dad18e3735c58808ac5832e1ab",
+      "digest": "097eb6cbc31f691062f13ff107e32dcc1a28e7e9a177e71852ae9aacbcfe31aa",
       "format": "tar.gz",
       "path": "psqldef",
       "providers": [
         {
-          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.29/psqldef_linux_amd64.tar.gz"
+          "url": "https://github.com/sqldef/sqldef/releases/download/v3.11.31/psqldef_linux_amd64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/sqldef/sqldef",
-          "tag": "v3.11.29",
+          "tag": "v3.11.31",
           "name": "psqldef_linux_amd64.tar.gz"
         }
       ]

@@ -4,38 +4,38 @@
   "name": "firecracker",
   "platforms": {
     "linux-aarch64": {
-      "size": 7294031,
+      "size": 7749828,
       "hash": "blake3",
-      "digest": "88866c496ce79db00dce78bc8dff467db0cb14d1cdf741c42fe75fd30bf409c6",
+      "digest": "c34d6d5142d2ef59bb5ebb6a795e879798a2a1d32950084475bc6efb24178d24",
       "format": "tar.gz",
-      "path": "release-v1.17.0-aarch64/firecracker-v1.17.0-aarch64",
+      "path": "release-v1.19.0-aarch64/firecracker-v1.19.0-aarch64",
       "providers": [
         {
-          "url": "https://github.com/firecracker-microvm/firecracker/releases/download/v1.17.0/firecracker-v1.17.0-aarch64.tgz"
+          "url": "https://github.com/firecracker-microvm/firecracker/releases/download/v1.19.0/firecracker-v1.19.0-aarch64.tgz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/firecracker-microvm/firecracker",
-          "tag": "v1.17.0",
-          "name": "firecracker-v1.17.0-aarch64.tgz"
+          "tag": "v1.19.0",
+          "name": "firecracker-v1.19.0-aarch64.tgz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 7464385,
+      "size": 7848623,
       "hash": "blake3",
-      "digest": "9a85b3c88228af8c474061957352b9fa8d0d082bfe9c11f8239bc8b70d77d079",
+      "digest": "ff717a336670670c5617b3d2b3acbf0c1ebd42770b7ac9689876aa3bbf528ccf",
       "format": "tar.gz",
-      "path": "release-v1.17.0-x86_64/firecracker-v1.17.0-x86_64",
+      "path": "release-v1.19.0-x86_64/firecracker-v1.19.0-x86_64",
       "providers": [
         {
-          "url": "https://github.com/firecracker-microvm/firecracker/releases/download/v1.17.0/firecracker-v1.17.0-x86_64.tgz"
+          "url": "https://github.com/firecracker-microvm/firecracker/releases/download/v1.19.0/firecracker-v1.19.0-x86_64.tgz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/firecracker-microvm/firecracker",
-          "tag": "v1.17.0",
-          "name": "firecracker-v1.17.0-x86_64.tgz"
+          "tag": "v1.19.0",
+          "name": "firecracker-v1.19.0-x86_64.tgz"
         }
       ]
     }

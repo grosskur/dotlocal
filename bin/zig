@@ -4,38 +4,38 @@
   "name": "zig",
   "platforms": {
     "macos-aarch64": {
-      "size": 53985220,
+      "size": 54001240,
       "hash": "blake3",
-      "digest": "f56869e4ef8df7b606b332f9fdfd20f723a100991e515057c69bca27f8b55333",
+      "digest": "1d380952ad357fbeb93fe96d04e4ae4b61d26bb9573bdf485f9356e677f3d86f",
       "format": "tar.xz",
-      "path": "zig-aarch64-macos-0.17.0/zig",
+      "path": "zig-aarch64-macos-0.17.1/zig",
       "providers": [
         {
-          "url": "https://ziglang.org/download/0.17.0/zig-aarch64-macos-0.17.0.tar.xz"
+          "url": "https://ziglang.org/download/0.17.1/zig-aarch64-macos-0.17.1.tar.xz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 52877280,
+      "size": 52977364,
       "hash": "blake3",
-      "digest": "dcea5a3d8817c3c872417315a56345e5745221ebd70b249cd6ada4643c5cc113",
+      "digest": "e3ff5a1c3801f6e0c7d944e3398e7c320c4daf4c687104e699e046d6f7659ceb",
       "format": "tar.xz",
-      "path": "zig-aarch64-linux-0.17.0/zig",
+      "path": "zig-aarch64-linux-0.17.1/zig",
       "providers": [
         {
-          "url": "https://ziglang.org/download/0.17.0/zig-aarch64-linux-0.17.0.tar.xz"
+          "url": "https://ziglang.org/download/0.17.1/zig-aarch64-linux-0.17.1.tar.xz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 57332648,
+      "size": 57411036,
       "hash": "blake3",
-      "digest": "665078f7724c9c694e920423918c08ed3577f92153119f094b5b5afdd1a2b603",
+      "digest": "9fe77fb10ace30b4c42d16939a7293ab7118caa4b8832962b3a3b9b38d34b5dc",
       "format": "tar.xz",
-      "path": "zig-x86_64-linux-0.17.0/zig",
+      "path": "zig-x86_64-linux-0.17.1/zig",
       "providers": [
         {
-          "url": "https://ziglang.org/download/0.17.0/zig-x86_64-linux-0.17.0.tar.xz"
+          "url": "https://ziglang.org/download/0.17.1/zig-x86_64-linux-0.17.1.tar.xz"
         }
       ]
     }
