@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "mbx",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 7276189,
+      "hash": "blake3",
+      "digest": "5134650775f582206540d71b4117f50210471925b75f56d431721c30d598f334",
+      "format": "tar.gz",
+      "path": "mbx",
+      "providers": [
+        {
+          "url": "https://github.com/jdx/mr-boxington/releases/download/v2.4.0/mbx-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jdx/mr-boxington",
+          "tag": "v2.4.0",
+          "name": "mbx-aarch64-apple-darwin.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 7687005,
+      "hash": "blake3",
+      "digest": "48869b388c4639e9f896f05a52aa82b6ff96545d3e790b077e53abc991f3c5ad",
+      "format": "tar.gz",
+      "path": "mbx",
+      "providers": [
+        {
+          "url": "https://github.com/jdx/mr-boxington/releases/download/v2.4.0/mbx-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jdx/mr-boxington",
+          "tag": "v2.4.0",
+          "name": "mbx-aarch64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 8318142,
+      "hash": "blake3",
+      "digest": "b030703d241b0069a3f0c5875c1cce4ca1f6b5c63e7471bd2b6fd6e8120ea8d9",
+      "format": "tar.gz",
+      "path": "mbx",
+      "providers": [
+        {
+          "url": "https://github.com/jdx/mr-boxington/releases/download/v2.4.0/mbx-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/jdx/mr-boxington",
+          "tag": "v2.4.0",
+          "name": "mbx-x86_64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}
