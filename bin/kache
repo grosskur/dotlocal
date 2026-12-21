@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "kache",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 16289859,
+      "hash": "blake3",
+      "digest": "2d511a2afe6af782c09cc2e0791a08d174949dddbc0b322ab32aee9c60929639",
+      "format": "tar.gz",
+      "path": "kache",
+      "providers": [
+        {
+          "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/kunobi-ninja/kache",
+          "tag": "v2.5.1",
+          "name": "kache-aarch64-apple-darwin.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 17649062,
+      "hash": "blake3",
+      "digest": "365708e21894e41307768959e6ece5eb2dfb220f90ea00ac012c972792ada2a4",
+      "format": "tar.gz",
+      "path": "kache",
+      "providers": [
+        {
+          "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/kunobi-ninja/kache",
+          "tag": "v2.5.1",
+          "name": "kache-aarch64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 19296182,
+      "hash": "blake3",
+      "digest": "31a3dc22ad06d59260570ef85e866ccdf95eec70e6bafc9f979f949b6fcb319a",
+      "format": "tar.gz",
+      "path": "kache",
+      "providers": [
+        {
+          "url": "https://github.com/kunobi-ninja/kache/releases/download/v2.5.1/kache-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/kunobi-ninja/kache",
+          "tag": "v2.5.1",
+          "name": "kache-x86_64-unknown-linux-musl.tar.gz"
+        }
+      ]
+    }
+  }
+}
