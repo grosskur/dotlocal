@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "hx",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 16686080,
+      "hash": "blake3",
+      "digest": "41aec30515e981bc97a7037bf24e4d9e03bb8afd7d782f98844a318db14bd1dc",
+      "format": "tar.xz",
+      "path": "helix-25.07.1-aarch64-macos/hx",
+      "providers": [
+        {
+          "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-aarch64-macos.tar.xz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/helix-editor/helix",
+          "tag": "25.07.1",
+          "name": "helix-25.07.1-aarch64-macos.tar.xz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 15607936,
+      "hash": "blake3",
+      "digest": "6c2eee3a8601f308580a291f80e22a0cd95899ef217fd831cb2798f8188fd819",
+      "format": "tar.xz",
+      "path": "helix-25.07.1-aarch64-linux/hx",
+      "providers": [
+        {
+          "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-aarch64-linux.tar.xz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/helix-editor/helix",
+          "tag": "25.07.1",
+          "name": "helix-25.07.1-aarch64-linux.tar.xz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 16636076,
+      "hash": "blake3",
+      "digest": "07bc48e4e146d2a3217f49105f4aa32fcb9026cc6e444f7aad5a2b15d473fe0c",
+      "format": "tar.xz",
+      "path": "helix-25.07.1-x86_64-linux/hx",
+      "providers": [
+        {
+          "url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64-linux.tar.xz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/helix-editor/helix",
+          "tag": "25.07.1",
+          "name": "helix-25.07.1-x86_64-linux.tar.xz"
+        }
+      ]
+    }
+  }
+}
