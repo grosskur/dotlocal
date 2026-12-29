@@ -7,6 +7,9 @@
 /bin/gsutil
 /bin/llama-cli
 /bin/llama-server
+/bin/node
+/bin/npm
+/bin/npx
 /bin/orb
 /bin/orbctl
 /bin/pi
