@@ -4,55 +4,55 @@
   "name": "opencode",
   "platforms": {
     "macos-aarch64": {
-      "size": 114364389,
+      "size": 115164199,
       "hash": "blake3",
-      "digest": "443d9cb707b43e0313eb85f37da721bd26f26921d0f5c139f5136842767812b2",
+      "digest": "41f2fcefcdee7cc41bc2cdbc7e9c19f0dfd928328aca378c738fc1ff4f0a005b",
       "format": "zip",
       "path": "opencode",
       "providers": [
         {
-          "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-darwin-arm64.zip"
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-darwin-arm64.zip"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/anomalyco/opencode",
-          "tag": "v2.6.6",
+          "tag": "v2.7.0",
           "name": "opencode-darwin-arm64.zip"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 128178443,
+      "size": 128954484,
       "hash": "blake3",
-      "digest": "5b6888f8ce26b77c003388ddb963da12d7be3619ca86092bcd45aa69420148c9",
+      "digest": "b36e7ac3033b422ff24256cb24963a95b5ea97e3a82a48fe8039538b12997bdc",
       "format": "tar.gz",
       "path": "opencode",
       "providers": [
         {
-          "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-linux-arm64.tar.gz"
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-arm64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/anomalyco/opencode",
-          "tag": "v2.6.6",
+          "tag": "v2.7.0",
           "name": "opencode-linux-arm64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 130344867,
+      "size": 131118988,
       "hash": "blake3",
-      "digest": "49bba1b4d7a5499ee9d6b436d82a0274c589ae38117d4771dfc377670258236c",
+      "digest": "d89e95af4d928a1b36c4d63bfaecc67bf095e7df3dd2a1d34fae5cd690db1ab6",
       "format": "tar.gz",
       "path": "opencode",
       "providers": [
         {
-          "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-linux-x64.tar.gz"
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-x64.tar.gz"
         },
         {
           "type": "github-release",
           "repo": "https://github.com/anomalyco/opencode",
-          "tag": "v2.6.6",
+          "tag": "v2.7.0",
           "name": "opencode-linux-x64.tar.gz"
         }
       ]
