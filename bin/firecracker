@@ -3,6 +3,24 @@
 {
   "name": "firecracker",
   "platforms": {
+    "macos-aarch64": {
+      "size": 1800224,
+      "hash": "blake3",
+      "digest": "708a289473a0ddf0532c2314d533489ca7044949dc0e6fa6279aeab2bbfac93a",
+      "format": "tar.gz",
+      "path": "firecracker-macos-v1.19.0-1-aarch64/firecracker",
+      "providers": [
+        {
+          "url": "https://github.com/exoharness/firecracker-macos/releases/download/v1.19.0-1/firecracker-macos-v1.19.0-1-aarch64.tgz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/exoharness/firecracker-macos",
+          "tag": "v1.19.0-1",
+          "name": "firecracker-macos-v1.19.0-1-aarch64.tgz"
+        }
+      ]
+    },
     "linux-aarch64": {
       "size": 7749828,
       "hash": "blake3",
