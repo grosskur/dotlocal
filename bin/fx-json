@@ -1,0 +1,58 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "fx-json",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 21407762,
+      "hash": "blake3",
+      "digest": "7ed77f4bbeefa6245fad76905292f139c545373024a5d4e49ad7d8af56ea67bb",
+      "path": "fx_darwin_arm64",
+      "providers": [
+        {
+          "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_darwin_arm64"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/antonmedv/fx",
+          "tag": "40.0.2",
+          "name": "fx_darwin_arm64"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 21026733,
+      "hash": "blake3",
+      "digest": "aad5b3bff2bb6ce7297014fb12b7dfbaab7253fc3c00a4d00df412672bbd4804",
+      "path": "fx_linux_arm64",
+      "providers": [
+        {
+          "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_linux_arm64"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/antonmedv/fx",
+          "tag": "40.0.2",
+          "name": "fx_linux_arm64"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 22334088,
+      "hash": "blake3",
+      "digest": "56ea5f05178418c8e1d3098641527309e14ca066482a2cc181a9effc54982439",
+      "path": "fx_linux_amd64",
+      "providers": [
+        {
+          "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_linux_amd64"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/antonmedv/fx",
+          "tag": "40.0.2",
+          "name": "fx_linux_amd64"
+        }
+      ]
+    }
+  }
+}

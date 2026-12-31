@@ -4,53 +4,56 @@
   "name": "fx",
   "platforms": {
     "macos-aarch64": {
-      "size": 21407762,
+      "size": 5541599,
       "hash": "blake3",
-      "digest": "7ed77f4bbeefa6245fad76905292f139c545373024a5d4e49ad7d8af56ea67bb",
-      "path": "fx_darwin_arm64",
+      "digest": "6a4f74b354398e34afce7ecd11c51841dafd5a2c76350f75f579be4060fe0b60",
+      "format": "tar.gz",
+      "path": "fx",
       "providers": [
         {
-          "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_darwin_arm64"
+          "url": "https://github.com/vercel-labs/fx/releases/download/v0.0.21/fx-macos-aarch64.tar.gz"
         },
         {
           "type": "github-release",
-          "repo": "https://github.com/antonmedv/fx",
-          "tag": "40.0.2",
-          "name": "fx_darwin_arm64"
+          "repo": "https://github.com/vercel-labs/fx",
+          "tag": "v0.0.21",
+          "name": "fx-macos-aarch64.tar.gz"
         }
       ]
     },
     "linux-aarch64": {
-      "size": 21026733,
+      "size": 8199929,
       "hash": "blake3",
-      "digest": "aad5b3bff2bb6ce7297014fb12b7dfbaab7253fc3c00a4d00df412672bbd4804",
-      "path": "fx_linux_arm64",
+      "digest": "551920a8f4a5e358160dab12246eb1cf8c5840cff26eb4ecd2229aaeaf4015f1",
+      "format": "tar.gz",
+      "path": "fx",
       "providers": [
         {
-          "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_linux_arm64"
+          "url": "https://github.com/vercel-labs/fx/releases/download/v0.0.21/fx-linux-aarch64.tar.gz"
         },
         {
           "type": "github-release",
-          "repo": "https://github.com/antonmedv/fx",
-          "tag": "40.0.2",
-          "name": "fx_linux_arm64"
+          "repo": "https://github.com/vercel-labs/fx",
+          "tag": "v0.0.21",
+          "name": "fx-linux-aarch64.tar.gz"
         }
       ]
     },
     "linux-x86_64": {
-      "size": 22334088,
+      "size": 8296614,
       "hash": "blake3",
-      "digest": "56ea5f05178418c8e1d3098641527309e14ca066482a2cc181a9effc54982439",
-      "path": "fx_linux_amd64",
+      "digest": "4bd43cada7e64907d816e2c167ecf4a924c53e604443fb41e419467e6b7633b6",
+      "format": "tar.gz",
+      "path": "fx",
       "providers": [
         {
-          "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_linux_amd64"
+          "url": "https://github.com/vercel-labs/fx/releases/download/v0.0.21/fx-linux-x86_64.tar.gz"
         },
         {
           "type": "github-release",
-          "repo": "https://github.com/antonmedv/fx",
-          "tag": "40.0.2",
-          "name": "fx_linux_amd64"
+          "repo": "https://github.com/vercel-labs/fx",
+          "tag": "v0.0.21",
+          "name": "fx-linux-x86_64.tar.gz"
         }
       ]
     }
