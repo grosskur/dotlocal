@@ -1,0 +1,61 @@
+#!/usr/bin/env dotslash
+
+{
+  "name": "blood-dev",
+  "platforms": {
+    "macos-aarch64": {
+      "size": 144471951,
+      "hash": "blake3",
+      "digest": "afdd70aa68d7c19baa91c29f3a38680566ad5a5169b49d472e9ab539e8a16bb6",
+      "format": "tar.gz",
+      "path": "blood-dev",
+      "providers": [
+        {
+          "url": "https://github.com/anomalyco/blood/releases/download/v0.0.28/blood-0.0.28-macos-arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/anomalyco/blood",
+          "tag": "v0.0.28",
+          "name": "blood-0.0.28-macos-arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-aarch64": {
+      "size": 147749385,
+      "hash": "blake3",
+      "digest": "338c52b9253374ffecdc08301a2528eb9e0f11b47764c7f4d552f03ca7fa4542",
+      "format": "tar.gz",
+      "path": "blood-dev",
+      "providers": [
+        {
+          "url": "https://github.com/anomalyco/blood/releases/download/v0.0.28/blood-0.0.28-linux-arm64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/anomalyco/blood",
+          "tag": "v0.0.28",
+          "name": "blood-0.0.28-linux-arm64.tar.gz"
+        }
+      ]
+    },
+    "linux-x86_64": {
+      "size": 149681457,
+      "hash": "blake3",
+      "digest": "92b0335791e0395b2a1c58035e0070ae1bab2ff6c583149ed1ecc0d857a0e767",
+      "format": "tar.gz",
+      "path": "blood-dev",
+      "providers": [
+        {
+          "url": "https://github.com/anomalyco/blood/releases/download/v0.0.28/blood-0.0.28-linux-x86_64.tar.gz"
+        },
+        {
+          "type": "github-release",
+          "repo": "https://github.com/anomalyco/blood",
+          "tag": "v0.0.28",
+          "name": "blood-0.0.28-linux-x86_64.tar.gz"
+        }
+      ]
+    }
+  }
+}
